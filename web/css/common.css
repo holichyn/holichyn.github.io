@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* === ROOT VARIABLES === */
+:root {
+    /* Font Families */
+    --font-heading: 'Google Sans', sans-serif;
+    --font-description: 'IBM Plex Mono', monospace;
+
+    /* Backgrounds */
+    --color-bg-primary: #08090B;
+    --color-bg-secondary: #1A1B20;
+    --color-bg-card-dark: #1A1B20;
+    --color-bg-card-light: #B2E4FF;
+    --color-bg-cases-speak: #B2E4FF;
+    --color-bg-running-logo: #1A1B20;
+
+    /* Borders & Lines */
+    --color-border: #2D2F37;
+
+    /* Text Colors */
+    --color-text-hero-title: #B2E4FF;
+    --color-text-display-title: #17262D;
+    --color-text-section-title: #FFFEFE;
+    --color-text-section-highlight: #9FA1AA;
+    --color-text-section-highlight-accent: #B2E4FF;
+    --color-text-title: #FFFEFE;
+    --color-text-title-dark: #17262D;
+    --color-text-sub-title-primary: #FFFEFE;
+    --color-text-sub-title-secondary: #B2E4FF;
+    --color-text-description-light: #3F515B;
+    --color-text-description-dark: #9FA1AA;
+    --color-text-navbar: #FFFEFE;
+    --color-text-navbar-hover: #22AFD7;
+    --color-text-running: #B2E4FF;
+    --color-text-link-hover: #9FA1AA;
+
+    /* Buttons, Icon & Input */
+    --color-btn-primary: #22AFD7;
+    --color-btn-primary-hover: #1892B5;
+    --color-btn-icon: #6F7281;
+    --color-btn-icon-hover: #FFFEFE;
+    --color-input-required: #FF0000;
+}
