@@ -73,6 +73,20 @@
     --font-weight-medium: medium;
     --transition-link: 0.3s ease;
 
+    /* Icon Sizes */
+    --icon-size-small: 10px;
+    --icon-size-medium: 18px;
+    --icon-size-large: 33px;
+    --icon-brand: 40px;
+    --icon-decorative: 50px;
+    --icon-menu: 24px;
+    --icon-asterisk-desktop: 21px;
+    --icon-asterisk-tablet: 19px;
+    --icon-asterisk-mobile: 16px;
+    --icon-star: 17px;
+    --icon-instagram: 26px;
+    --icon-contact: 18px;
+
     /* Font Sizes & Line Heights */
     --fs-h1: 280px;
 }
