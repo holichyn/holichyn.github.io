@@ -46,4 +46,26 @@
     --color-btn-icon: #6F7281;
     --color-btn-icon-hover: #FFFEFE;
     --color-input-required: #FF0000;
+
+    /* Button */
+    --border-radius-small: 20px;
+    --border-radius-medium: 24px;
+    --border-radius-large: 30px;
+    --border: 1px solid var(--color-border);
+    --font-weight: medium;
+    --cursor: pointer;
+    --transition-button: 0.3s ease;
+
+    /* Link */
+    --color-link-primary: #FFFEFE;
+    --color-link-primary-hover: #9FA1AA;
+    --color-link-secondary: #9FA1AA;
+    --color-link-secondary-hover: #6F7281;
+    --color-link-accent: #B2E4FF;
+    --color-link-accent-hover: #22AFD7;
+    --color-link-arrow: #FFFEFE;
+    --color-link-arrow-hover: #22AFD7;
+    --font-weight-normal: normal;
+    --font-weight-medium: medium;
+    --transition-link: 0.3s ease;
 }
