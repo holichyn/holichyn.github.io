@@ -43,6 +43,10 @@
     /* Buttons, Icon & Input */
     --color-btn-primary: #22AFD7;
     --color-btn-primary-hover: #1892B5;
+    --color-btn-text: #FFFEFE;
+    --color-btn-social-media: #08090B;
+    --color-btn-arrow: #08090B;
+    --color-btn-arrow-hover: #2D2F37;
     --color-btn-icon: #6F7281;
     --color-btn-icon-hover: #FFFEFE;
     --color-input-required: #FF0000;
@@ -68,4 +72,7 @@
     --font-weight-normal: normal;
     --font-weight-medium: medium;
     --transition-link: 0.3s ease;
+
+    /* Font Sizes & Line Heights */
+    --fs-h1: 280px;
 }
