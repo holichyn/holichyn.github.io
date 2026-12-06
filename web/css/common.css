@@ -257,3 +257,33 @@ p {
 .btn-social-media:hover {
     background-color: var(--color-btn-social-media-hover);
 }
+
+
+
+
+/*Tablet Styles*/
+@media screen and (max-width: 1278px) {
+    :root {
+        --fs-h1: 245px;
+        --fs-h2: 200px;
+        --fs-h3: 45px;
+        --fs-h4: 36px;
+        --fs-h5: 28px;
+        --fs-h6: 22px;
+        --fs-feature-title: 20px;
+        --fs-small-title: 18px;
+    }
+}
+
+/*Mobile Styles*/
+@media screen and (max-width: 766px) {
+    :root {
+        --fs-h1: 142px;
+        --fs-h2: 120px;
+        --fs-h3: 36px;
+        --fs-h4: 31px;
+        --fs-h5: 26px;
+        --fs-feature-title: 19px;
+        --fs-small-title: 17px;
+    }
+}
