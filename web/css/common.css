@@ -120,3 +120,82 @@
     --lh-info: 1.5;
 
 }
+
+/* === GLOBAL TYPOGRAPHY === */
+body {
+    font-family: var(--font-heading);
+    color: var(--color-text-title);
+    background-color: var(--color-bg-primary);
+}
+
+/* === HEADINGS & HEADING-FONT CLASSES === */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.feature-title,
+.small-title,
+.nav-item,
+.btn-primary,
+.sub-title,
+.btn-header {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
+h1 {
+    font-size: var(--fs-h1);
+    line-height: var(--lh-h1);
+    color: var(--color-text-hero-title);
+}
+
+h2 {
+    font-size: var(--fs-h2);
+    line-height: var(--lh-h2);
+    color: var(--color-text-display-title);
+}
+
+h3 {
+    font-size: var(--fs-h3);
+    line-height: var(--lh-h3);
+    color: var(--color-text-section-title);
+}
+
+h4 {
+    font-size: var(--fs-h4);
+    line-height: var(--lh-h4);
+}
+
+h5 {
+    font-size: var(--fs-h5);
+    line-height: var(--lh-h5);
+}
+
+h6 {
+    font-size: var(--fs-h6);
+    line-height: var(--lh-h6);
+}
+
+.feature-title {
+    font-size: var(--fs-feature-title);
+    line-height: var(--lh-feature-title);
+}
+
+.small-title {
+    font-size: var(--fs-small-title);
+    line-height: var(--lh-small-title);
+}
+
+.nav-item,
+.btn-primary {
+    font-size: var(--fs-nav-item);
+    line-height: var(--lh-nav-item);
+}
+
+.sub-title,
+.btn-header {
+    font-size: var(--fs-sub-title);
+    line-height: var(--lh-sub-title);
+}
