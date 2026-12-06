@@ -45,6 +45,7 @@
     --color-btn-primary-hover: #1892B5;
     --color-btn-text: #FFFEFE;
     --color-btn-social-media: #08090B;
+    --color-btn-social-media-hover: #9FA1AA;
     --color-btn-arrow: #08090B;
     --color-btn-arrow-hover: #2D2F37;
     --color-btn-icon: #6F7281;
@@ -56,7 +57,6 @@
     --border-radius-medium: 24px;
     --border-radius-large: 30px;
     --border: 1px solid var(--color-border);
-    --font-weight: medium;
     --cursor: pointer;
     --transition-button: 0.3s ease;
 
