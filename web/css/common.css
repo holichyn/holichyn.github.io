@@ -142,7 +142,7 @@ h6,
 .sub-title,
 .btn-header {
     font-family: var(--font-heading);
-    font-weight: 400;
+    font-weight: 500;
 }
 
 h1 {
@@ -198,6 +198,29 @@ h6 {
 .btn-header {
     font-size: var(--fs-sub-title);
     line-height: var(--lh-sub-title);
+}
+
+/* === DESCRIPTION-FONT CLASSES === */
+p,
+.input,
+.info {
+    font-family: var(--font-description);
+    font-weight: 400;
+}
+
+p {
+    font-size: var(--fs-description);
+    line-height: var(--lh-description);
+}
+
+.input {
+    font-size: var(--fs-input);
+    line-height: var(--lh-input);
+}
+
+.info {
+    font-size: var(--fs-info);
+    line-height: var(--lh-info);
 }
 
 /* Button Styles */
