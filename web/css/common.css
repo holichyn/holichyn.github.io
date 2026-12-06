@@ -87,6 +87,36 @@
     --icon-instagram: 26px;
     --icon-contact: 18px;
 
-    /* Font Sizes & Line Heights */
+    /* Font Sizes */
     --fs-h1: 280px;
+    --fs-h2: 230px;
+    --fs-h3: 57px;
+    --fs-h4: 47px;
+    --fs-h5: 35px;
+    --fs-h6: 28px;
+    --fs-feature-title: 23px;
+    --fs-small-title: 19px;
+    --fs-nav-item: 16px;
+    --fs-sub-title: 14px;
+    --fs-btn-social: 13px;
+    --fs-description: 16px;
+    --fs-input: 15px;
+    --fs-info: 14px;
+
+    /* Line Heights */
+    --lh-h1: 1;
+    --lh-h2: 1;
+    --lh-h3: 1.11;
+    --lh-h4: 1.13;
+    --lh-h5: 1.11;
+    --lh-h6: 1.21;
+    --lh-feature-title: 1.22;
+    --lh-small-title: 1.26;
+    --lh-nav-item: 1;
+    --lh-sub-title: 1;
+    --lh-btn-social: 1.38;
+    --lh-description: 1.63;
+    --lh-input: 1.6;
+    --lh-info: 1.5;
+
 }
