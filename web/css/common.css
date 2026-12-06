@@ -45,6 +45,7 @@
     --color-btn-primary-hover: #1892B5;
     --color-btn-text: #FFFEFE;
     --color-btn-social-media: #08090B;
+    --color-btn-social-media-hover: #9FA1AA;
     --color-btn-arrow: #08090B;
     --color-btn-arrow-hover: #2D2F37;
     --color-btn-icon: #6F7281;
@@ -56,7 +57,6 @@
     --border-radius-medium: 24px;
     --border-radius-large: 30px;
     --border: 1px solid var(--color-border);
-    --font-weight: medium;
     --cursor: pointer;
     --transition-button: 0.3s ease;
 
@@ -89,4 +89,39 @@
 
     /* Font Sizes & Line Heights */
     --fs-h1: 280px;
+}
+
+/* Button Styles */
+.btn-faq,
+.btn-header,
+.btn-primary {
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-medium);
+}
+
+.btn-social-media,
+.btn-faq,
+.btn-header,
+.btn-primary {
+    color: var(--color-btn-text);
+    cursor: var(--cursor);
+    transition: var(--transition-button);
+}
+
+.btn-social-media,
+.btn-faq {
+    background-color: var(--color-btn-social-media);
+    border: var(--border);
+}
+
+.btn-social-media {
+    font-family: var(--font-description);
+    font-size: ;
+    height: 31px;
+    padding: 6px 13px;
+    border-radius: var(--border-radius-small);
+}
+
+.btn-social-media:hover {
+    background-color: var(--color-btn-social-media-hover);
 }
