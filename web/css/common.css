@@ -54,6 +54,8 @@
     --color-btn-icon-hover: #FFFEFE;
     --color-input-required: #FF0000;
     --color-btn-faq-hover: #2D2F37;
+    --color-brand: #6F7281;
+    --color-brand-hover: #B2E4FF;
 
     /* Button */
     --border-radius-small: 20px;
@@ -251,7 +253,7 @@ p {
     background-color: var(--color-btn-arrow);
     color: var(--color-btn-arrow-text);
     border-radius: var(--border-radius-medium);
-    width: 90px;
+    max-width: 90px;
     height: 37px;
     padding: 12px 36px;
     transition: var(--transition-button);
@@ -277,7 +279,7 @@ p {
 .btn-header {
     font-size: var(--fs-info);
     line-height: var(--lh-info);
-    width: 115px;
+    max-width: 115px;
     height: 43px;
     padding: 12px 17px;
     border-radius: var(--border-radius-large);
@@ -286,7 +288,7 @@ p {
 .btn-primary {
     font-size: var(--fs-description);
     line-height: var(--lh-description);
-    width: 148px;
+    max-width: 148px;
     height: 55px;
     padding: 18px 40px;
     border-radius: var(--border-radius-large);
@@ -368,7 +370,7 @@ p {
     color: var(--color-text-field);
     border-color: var(--color-border);
     padding: 13px 14px;
-    width: 305px;
+    max-width: 305px;
     height: 48px;
 }
 
@@ -380,6 +382,14 @@ p {
     width: 25px;
     height: 18px;
     border-color: var(--color-border);
+}
+
+.brand {
+    color: var(--color-brand);
+}
+
+.brand:hover {
+    color: var(--color-brand-hover);
 }
 
 /* === FOOTER === */
@@ -481,22 +491,27 @@ p {
 
     .btn-arrow {
         padding: 10px 26px;
-        width: 70px;
+        max-width: 70px;
         height: 32px;
     }
 
     .btn-primary {
-        width: 140px;
+        max-width: 140px;
         height: 51px;
         padding: 16px 36px;
     }
 
-    .btn-header {
-        font-size: var(--fs-h4);
-        line-height: var(--lh-h4);
+    .link-contact-info {
+        font-size: var(--fs-h6);
+        line-height: var(--lh-h6);
     }
 
-    .btn-faq {
+    .link-inline {
+        font-size: var(--fs-feature-title);
+        line-height: var(--lh-feature-title);
+    }
+
+    .link-project-email {
         font-size: var(--fs-h4);
         line-height: var(--lh-h4);
     }
@@ -513,5 +528,33 @@ p {
         --fs-h5: 26px;
         --fs-feature-title: 19px;
         --fs-small-title: 17px;
+    }
+
+    .btn-primary {
+        font-size: var(--fs-input);
+        line-height: var(--lh-input);
+        padding: 14px 32px;
+        max-width: 128px;
+        height: 47px;
+    }
+
+    .btn-arrow {
+        max-width: 70px;
+        height: 32px;
+    }
+
+    .link-contact-info {
+        font-size: var(--fs-feature-title);
+        line-height: var(--lh-feature-title);
+    }
+
+    .link-project-email {
+        font-size: var(--fs-h4);
+        line-height: var(--lh-h4);
+    }
+
+    .link-map {
+        font-size: var(--fs-input);
+        line-height: var(--lh-input);
     }
 }
