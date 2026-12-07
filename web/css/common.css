@@ -263,7 +263,8 @@ p {
 
 .btn-social-media {
     font-family: var(--font-description);
-    font-size: var(--fs-btn-social-media);
+    font-size: var(--fs-btn-social);
+    line-height: var(--lh-btn-social);
     height: 31px;
     padding: 6px 13px;
     border-radius: var(--border-radius-small);
@@ -274,6 +275,8 @@ p {
 }
 
 .btn-header {
+    font-size: var(--fs-info);
+    line-height: var(--lh-info);
     width: 115px;
     height: 43px;
     padding: 12px 17px;
@@ -281,6 +284,8 @@ p {
 }
 
 .btn-primary {
+    font-size: var(--fs-description);
+    line-height: var(--lh-description);
     width: 148px;
     height: 55px;
     padding: 18px 40px;
@@ -319,9 +324,21 @@ p {
     color: var(--color-link-accent-hover);
 }
 
+.link-contact-info {
+    font-size: var(--fs-h4);
+    line-height: var(--lh-h4);
+}
+
+.link-inline {
+    font-size: var(--fs-nav-item);
+    line-height: var(--lh-nav-item);
+}
+
 .link-service-email {
     color: var(--color-link-secondary);
     font-weight: var(--font-weight-normal);
+    font-size: var(--fs-nav-item);
+    line-height: var(--lh-nav-item);
 }
 
 .link-service-email:hover {
@@ -331,6 +348,8 @@ p {
 .link-project-email {
     color: var(--color-link-accent);
     font-weight: var(--font-weight-medium);
+    font-size: var(--fs-h4);
+    line-height: var(--lh-h4);
 }
 
 .link-project-email:hover {
@@ -342,6 +361,7 @@ p {
     font-family: var(--font-description);
     font-weight: var(--font-weight-normal);
     font-size: var(--fs-input);
+    line-height: var(--lh-input);
     color: var(--color-text-field);
     border-color: var(--color-border);
     padding: 13px 14px;
@@ -370,6 +390,18 @@ p {
         --fs-h6: 22px;
         --fs-feature-title: 20px;
         --fs-small-title: 18px;
+    }
+
+    .btn-arrow {
+        padding: 10px 26px;
+        width: 70px;
+        height: 32px;
+    }
+
+    .btn-primary {
+        width: 140px;
+        height: 51px;
+        padding: 16px 36px;
     }
 }
 
