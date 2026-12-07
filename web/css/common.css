@@ -271,7 +271,7 @@ p {
 }
 
 .btn-social-media:hover {
-    background-color: var(--color-btn-social-media-hover);
+    color: var(--color-btn-social-media-hover);
 }
 
 .btn-header {
@@ -310,11 +310,13 @@ p {
 /* Link Styles */
 .link-contact-info,
 .link-inline,
-.link-arrow {
+.link-arrow,
+.link-map {
     color: var(--color-link-primary);
     font-weight: var(--font-weight-medium);
 }
 
+.link-map:hover,
 .link-contact-info:hover {
     color: var(--color-link-primary-hover);
 }
@@ -329,6 +331,7 @@ p {
     line-height: var(--lh-h4);
 }
 
+.link-map,
 .link-inline {
     font-size: var(--fs-nav-item);
     line-height: var(--lh-nav-item);
@@ -379,6 +382,10 @@ p {
     border-color: var(--color-border);
 }
 
+/* === FOOTER === */
+
+
+
 /*Tablet Styles*/
 @media screen and (max-width: 1278px) {
     :root {
@@ -414,6 +421,7 @@ p {
         line-height: var(--lh-h4);
     }
 }
+
 
 /*Mobile Styles*/
 @media screen and (max-width: 766px) {
