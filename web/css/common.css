@@ -22,6 +22,7 @@
 
     /* Borders & Lines */
     --color-border: #2D2F37;
+    --color-border-required: #FF0707;
 
     /* Text Colors */
     --color-text-hero-title: #B2E4FF;
@@ -39,6 +40,7 @@
     --color-text-navbar-hover: #22AFD7;
     --color-text-running: #B2E4FF;
     --color-text-link-hover: #9FA1AA;
+    --color-text-field: #6F7281;
 
     /* Buttons, Icon & Input */
     --color-btn-primary: #22AFD7;
@@ -51,6 +53,7 @@
     --color-btn-icon: #6F7281;
     --color-btn-icon-hover: #FFFEFE;
     --color-input-required: #FF0000;
+    --color-btn-faq-hover: #2D2F37;
 
     /* Button */
     --border-radius-small: 20px;
@@ -67,8 +70,6 @@
     --color-link-secondary-hover: #6F7281;
     --color-link-accent: #B2E4FF;
     --color-link-accent-hover: #22AFD7;
-    --color-link-arrow: #FFFEFE;
-    --color-link-arrow-hover: #22AFD7;
     --font-weight-normal: normal;
     --font-weight-medium: medium;
     --transition-link: 0.3s ease;
@@ -246,6 +247,20 @@ p {
     border: var(--border);
 }
 
+.btn-arrow {
+    background-color: var(--color-btn-arrow);
+    color: var(--color-btn-arrow-text);
+    border-radius: var(--border-radius-medium);
+    width: 90px;
+    height: 37px;
+    padding: 12px 36px;
+    transition: var(--transition-button);
+}
+
+.btn-arrow:hover {
+    background-color: var(--color-btn-arrow-hover);
+}
+
 .btn-social-media {
     font-family: var(--font-description);
     font-size: var(--fs-btn-social-media);
@@ -258,8 +273,91 @@ p {
     background-color: var(--color-btn-social-media-hover);
 }
 
+.btn-header {
+    width: 115px;
+    height: 43px;
+    padding: 12px 17px;
+    border-radius: var(--border-radius-large);
+}
 
+.btn-primary {
+    width: 148px;
+    height: 55px;
+    padding: 18px 40px;
+    border-radius: var(--border-radius-large);
+}
 
+.btn-faq:hover {
+    background-color: var(--color-btn-faq-hover);
+}
+
+.btn-icon {
+    width: 40px;
+    height: 40px;
+    transition: var(--transition-button);
+    background-color: var(--color-btn-icon);
+}
+
+.btn-icon:hover {
+    background-color: var(--color-btn-icon-hover);
+}
+
+/* Link Styles */
+.link-contact-info,
+.link-inline,
+.link-arrow {
+    color: var(--color-link-primary);
+    font-weight: var(--font-weight-medium);
+}
+
+.link-contact-info:hover {
+    color: var(--color-link-primary-hover);
+}
+
+.link-inline:hover,
+.link-arrow:hover {
+    color: var(--color-link-accent-hover);
+}
+
+.link-service-email {
+    color: var(--color-link-secondary);
+    font-weight: var(--font-weight-normal);
+}
+
+.link-service-email:hover {
+    color: var(--color-link-secondary-hover);
+}
+
+.link-project-email {
+    color: var(--color-link-accent);
+    font-weight: var(--font-weight-medium);
+}
+
+.link-project-email:hover {
+    color: var(--color-link-accent-hover);
+}
+
+/* Text Field Styles */
+.text-field {
+    font-family: var(--font-description);
+    font-weight: var(--font-weight-normal);
+    font-size: var(--fs-input);
+    color: var(--color-text-field);
+    border-color: var(--color-border);
+    padding: 13px 14px;
+    width: 305px;
+    height: 48px;
+}
+
+.text-field:focus {
+    border-color: var(--color-border-required);
+}
+
+.checkbox {
+    width: 25px;
+    height: 18px;
+    border-color: var(--color-border);
+}
 
 /*Tablet Styles*/
 @media screen and (max-width: 1278px) {
