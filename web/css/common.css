@@ -515,8 +515,8 @@ p {
         font-size: var(--fs-h4);
         line-height: var(--lh-h4);
     }
-}
 
+}
 
 /*Mobile Styles*/
 @media screen and (max-width: 766px) {
@@ -543,18 +543,4 @@ p {
         height: 32px;
     }
 
-    .link-contact-info {
-        font-size: var(--fs-feature-title);
-        line-height: var(--lh-feature-title);
-    }
-
-    .link-project-email {
-        font-size: var(--fs-h4);
-        line-height: var(--lh-h4);
-    }
-
-    .link-map {
-        font-size: var(--fs-input);
-        line-height: var(--lh-input);
-    }
 }
