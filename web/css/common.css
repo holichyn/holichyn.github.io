@@ -403,6 +403,16 @@ p {
         height: 51px;
         padding: 16px 36px;
     }
+
+    .btn-header {
+        font-size: var(--fs-h4);
+        line-height: var(--lh-h4);
+    }
+
+    .btn-faq {
+        font-size: var(--fs-h4);
+        line-height: var(--lh-h4);
+    }
 }
 
 /*Mobile Styles*/
