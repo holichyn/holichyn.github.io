@@ -145,7 +145,7 @@ h6,
 .sub-title,
 .btn-header {
     font-family: var(--font-heading);
-    font-weight: 500;
+    font-weight: var(--font-weight-medium);
 }
 
 h1 {
@@ -208,7 +208,7 @@ p,
 .input,
 .info {
     font-family: var(--font-description);
-    font-weight: 400;
+    font-weight: var(--font-weight-normal);
 }
 
 p {
@@ -462,11 +462,11 @@ p {
 }
 
 .footer-coloum:first-child {
-    width: 42%;
+    width: calc((100% - 96px) / 2);
 }
 
 .footer-coloum {
-    width: 25%;
+    width: calc((100% - 96px) / 4);
 }
 
 .footer-top .small-title {
@@ -474,12 +474,7 @@ p {
     margin-bottom: 18px;
 }
 
-.small-title {
-    color: var(--color-text-description-dark);
-    margin-bottom: 18px;
-}
-
-.footer-address {
+.footer-top .footer-address {
     color: var(--color-text-title);
     margin-bottom: 20px;
 }
@@ -511,12 +506,12 @@ p {
 }
 
 .footer-hours {
-    width: 42%;
+    width: calc((100% - 96px) / 2);
     color: var(--color-text-title);
 }
 
 .footer-bottom .link-contact-info {
-    width: 25%;
+    width: calc((100% - 96px) / 2);
     text-decoration: none;
     transition: var(--transition-link);
 }
@@ -561,6 +556,7 @@ p {
         font-size: var(--fs-h4);
         line-height: var(--lh-h4);
     }
+
 }
 
 
@@ -589,18 +585,4 @@ p {
         height: 32px;
     }
 
-    .link-contact-info {
-        font-size: var(--fs-feature-title);
-        line-height: var(--lh-feature-title);
-    }
-
-    .link-project-email {
-        font-size: var(--fs-h4);
-        line-height: var(--lh-h4);
-    }
-
-    .link-map {
-        font-size: var(--fs-input);
-        line-height: var(--lh-input);
-    }
 }
