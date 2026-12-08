@@ -557,6 +557,22 @@ p {
         line-height: var(--lh-h4);
     }
 
+    .header-container {
+        padding: 15px 30px;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
 }
 
 
