@@ -287,6 +287,10 @@ p {
     text-decoration: none;
 }
 
+.btn-header:hover {
+    background-color: var(--color-btn-primary-hover);
+}
+
 .btn-primary {
     font-size: var(--fs-description);
     line-height: var(--lh-description);
@@ -546,6 +550,22 @@ p {
     .link-project-email {
         font-size: var(--fs-h4);
         line-height: var(--lh-h4);
+    }
+
+    .header-container {
+        padding: 15px 30px;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
     }
 
 }
