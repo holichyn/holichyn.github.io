@@ -475,11 +475,6 @@ p {
     margin-bottom: 20px;
 }
 
-.link-map {
-    text-decoration: none;
-    transition: transform var(--transition-link);
-}
-
 .footer-socials {
     display: flex;
     flex-wrap: wrap;
@@ -554,7 +549,6 @@ p {
     }
 
 }
-
 
 /*Mobile Styles*/
 @media screen and (max-width: 766px) {
