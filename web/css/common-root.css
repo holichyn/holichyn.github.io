@@ -31,6 +31,7 @@
     --color-text-description-light: #3F515B;
     --color-text-description-dark: #9FA1AA;
     --color-text-navbar: #FFFEFE;
+    --color-text-navbar-active: #22AFD7;
     --color-text-navbar-hover: #22AFD7;
     --color-text-running: #B2E4FF;
     --color-text-link-hover: #9FA1AA;
@@ -85,14 +86,30 @@
     --icon-contact: 18px;
 
     /* Font Sizes */
-    --fs-h1: 280px;
-    --fs-h2: 230px;
-    --fs-h3: 57px;
-    --fs-h4: 47px;
-    --fs-h5: 35px;
-    --fs-h6: 28px;
+    --fs-hero-title: 280px;
+    --fs-hero-title-tablet: 245px;
+    --fs-hero-title-mobile: 142px;
+    --fs-display-title: 230px;
+    --fs-display-title-tablet: 200px;
+    --fs-display-title-mobile: 120px;
+    --fs-section-title: 57px;
+    --fs-section-title-tablet: 45px;
+    --fs-section-title-mobile: 36px;
+    --fs-title: 47px;
+    --fs-title-tablet: 36px;
+    --fs-title-mobile: 31px;
+    --fs-faq-text: 35px;
+    --fs-faq-text-tablet: 28px;
+    --fs-faq-text-mobile: 26px;
+    --fs-lead-text: 28px;
+    --fs-lead-text-tablet: 28px;
+    --fs-lead-text-mobile: 26px;
     --fs-feature-title: 23px;
+    --fs-feature-title-tablet: 20px;
+    --fs-feature-title-mobile: 19px;
     --fs-small-title: 19px;
+    --fs-small-title-tablet: 18px;
+    --fs-small-title-mobile: 17px;
     --fs-nav-item: 16px;
     --fs-sub-title: 14px;
     --fs-btn-social: 13px;
@@ -101,54 +118,14 @@
     --fs-info: 14px;
 
     /* Line Heights */
-    --lh-h1: 1;
-    --lh-h2: 1;
-    --lh-h3: 1.11;
-    --lh-h4: 1.13;
-    --lh-h5: 1.11;
-    --lh-h6: 1.21;
-    --lh-feature-title: 1.22;
-    --lh-small-title: 1.26;
-    --lh-nav-item: 1;
-    --lh-sub-title: 1;
-    --lh-btn-social: 1.38;
-    --lh-description: 1.63;
-    --lh-input: 1.6;
-    --lh-info: 1.5;
-
+    --lh-xs: 1;
+    --lh-sm: 1.2;
+    --lh-md: 1.4;
+    --lh-lg: 1.6;
 }
 
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-}
-
-/*Tablet Styles*/
-@media screen and (max-width: 1278px) {
-    :root {
-        --fs-h1: 245px;
-        --fs-h2: 200px;
-        --fs-h3: 45px;
-        --fs-h4: 36px;
-        --fs-h5: 28px;
-        --fs-h6: 22px;
-        --fs-feature-title: 20px;
-        --fs-small-title: 18px;
-    }
-
-}
-
-/*Mobile Styles*/
-@media screen and (max-width: 766px) {
-    :root {
-        --fs-h1: 142px;
-        --fs-h2: 120px;
-        --fs-h3: 36px;
-        --fs-h4: 31px;
-        --fs-h5: 26px;
-        --fs-feature-title: 19px;
-        --fs-small-title: 17px;
-    }
-
 }

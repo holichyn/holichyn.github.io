@@ -6,12 +6,12 @@ body {
 }
 
 /* === HEADINGS & HEADING-FONT CLASSES === */
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
+.hero-title,
+.display-title,
+.section-title,
+.title,
+.faq-text,
+.lead-text,
 .feature-title,
 .small-title,
 .nav-item,
@@ -22,80 +22,80 @@ h6,
     font-weight: var(--font-weight-medium);
 }
 
-h1 {
-    font-size: var(--fs-h1);
-    line-height: var(--lh-h1);
+.hero-title {
+    font-size: var(--fs-hero-title);
+    line-height: var(--lh-xs);
     color: var(--color-text-hero-title);
 }
 
-h2 {
-    font-size: var(--fs-h2);
-    line-height: var(--lh-h2);
+.display-title {
+    font-size: var(--fs-display-title);
+    line-height: var(--lh-xs);
     color: var(--color-text-display-title);
 }
 
-h3 {
-    font-size: var(--fs-h3);
-    line-height: var(--lh-h3);
+.section-title {
+    font-size: var(--fs-section-title);
+    line-height: var(--lh-xs);
     color: var(--color-text-section-title);
 }
 
-h4 {
-    font-size: var(--fs-h4);
-    line-height: var(--lh-h4);
+.title {
+    font-size: var(--fs-title);
+    line-height: var(--lh-xs);
 }
 
-h5 {
-    font-size: var(--fs-h5);
-    line-height: var(--lh-h5);
+.faq-text {
+    font-size: var(--fs-faq-text);
+    line-height: var(--lh-xs);
 }
 
-h6 {
-    font-size: var(--fs-h6);
-    line-height: var(--lh-h6);
+.lead-text {
+    font-size: var(--fs-lead-text);
+    line-height: var(--lh-sm);
 }
 
 .feature-title {
     font-size: var(--fs-feature-title);
-    line-height: var(--lh-feature-title);
+    line-height: var(--lh-sm);
 }
 
 .small-title {
     font-size: var(--fs-small-title);
-    line-height: var(--lh-small-title);
+    line-height: var(--lh-sm);
 }
 
 .nav-item,
 .btn-primary {
     font-size: var(--fs-nav-item);
-    line-height: var(--lh-nav-item);
+    line-height: var(--lh-xs);
 }
 
 .sub-title,
 .btn-header {
     font-size: var(--fs-sub-title);
-    line-height: var(--lh-sub-title);
+    line-height: var(--lh-xs);
 }
 
 /* === DESCRIPTION-FONT CLASSES === */
-p,
+.description,
 .input,
 .info {
     font-family: var(--font-description);
     font-weight: var(--font-weight-normal);
 }
 
-p {
+.description {
     font-size: var(--fs-description);
-    line-height: var(--lh-description);
+    line-height: var(--lh-lg);
 }
 
-.input {
+input {
     font-size: var(--fs-input);
-    line-height: var(--lh-input);
+    line-height: var(--lh-lg);
 }
 
 .info {
     font-size: var(--fs-info);
-    line-height: var(--lh-info);
+    line-height: var(--lh-md);
 }
