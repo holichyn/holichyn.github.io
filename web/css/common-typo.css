@@ -87,6 +87,7 @@ body {
 .info {
     font-family: var(--font-description);
     font-weight: var(--font-weight-normal);
+    color: var(--color-text-description-dark);
 }
 
 .description {

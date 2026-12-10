@@ -21,7 +21,8 @@
 
     /* Text Colors */
     --color-text-hero-title: #B2E4FF;
-    --color-text-display-title: #17262D;
+    --color-text-display-title-dark: #17262D;
+    --color-text-display-title-light: #B2E4FF;
     --color-text-section-title: #FFFEFE;
     --color-text-section-highlight: #9FA1AA;
     --color-text-section-highlight-accent: #B2E4FF;
@@ -29,8 +30,8 @@
     --color-text-title-dark: #17262D;
     --color-text-sub-title-primary: #FFFEFE;
     --color-text-sub-title-secondary: #B2E4FF;
-    --color-text-description-light: #3F515B;
-    --color-text-description-dark: #9FA1AA;
+    --color-text-description-dark: #3F515B;
+    --color-text-description-light: #9FA1AA;
     --color-text-navbar: #FFFEFE;
     --color-text-navbar-active: #22AFD7;
     --color-text-navbar-hover: #22AFD7;

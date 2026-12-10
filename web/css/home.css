@@ -126,9 +126,51 @@
     color: var(--color-link-accent-hover);
 }
 
+/*Team-Matter*/
+.section-team-matter {
+    padding: 80px;
+}
+
+.team-heading {
+    color: var(--color-text-display-title-light);
+    margin: 0 0 90px;
+}
+
+.team-grid {
+    display: flex;
+    gap: 28px;
+}
+
+.team-card {
+    width: calc((100% - 84px) / 4);
+}
+
+.team-media {
+    max-width: 400px;
+    border-radius: 24px;
+    overflow: hidden;
+    margin: 40px 0px;
+}
+
+.team-media img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    transition: var(--transition-link);
+}
+
+.team-card:hover .team-media img {
+    transform: scale(1.05);
+}
+
+.team-role {
+    margin-top: 4px;
+    color: var(--color-text-description-light);
+}
+
 /*Instagram Feed*/
 .section-instagram-feed {
-    padding: 0 80px;
+    padding: 50px 80px;
 }
 
 .instagram-layout,
@@ -187,7 +229,6 @@
     opacity: 0.7;
     transition: var(--transition-link);
 }
-
 
 .instagram-handle {
     color: var(----color-text-title-dark);
