@@ -1,8 +1,5 @@
 /* Hero Section */
-.header {
-    background-color: transparent;
-    border-bottom: none;
-}
+
 
 .container {
     max-width: 1521px;
@@ -83,14 +80,49 @@
     background-color: var(--color-bg-running-logo);
     padding: 30px 0;
     margin-top: 80px;
-}
-
-.running-logo .container {
     overflow: hidden;
 }
 
 .logo-track {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 1px;
+}
+
+/*Section Brand Services*/
+.section-brand-services {
+    padding: 150px 80px;
+}
+
+.services-header {
+    margin-bottom: 30px;
+}
+
+.services-heading {
+    max-width: 600px;
+    margin-bottom: 60px;
+}
+
+.services-list {
+    border-top: 1px solid var(--color-border-accent);
+    padding-top: 36px;
+}
+
+.service-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 36px 0;
+    border-bottom: var(--border);
+}
+
+.service-arrow {
+    max-width: 33px;
+    fill: currentColor;
+    color: var(--color-link-primary);
+    transition: var(--transition-link)
+}
+
+.service-row:hover .service-arrow {
+    color: var(--color-link-accent-hover);
 }
