@@ -59,17 +59,20 @@
     text-decoration: none;
 }
 
-.btn-header:hover {
+.btn-header:hover,
+.btn-primary:hover {
     background-color: var(--color-btn-primary-hover);
 }
 
 .btn-primary {
+    background-color: var(--color-btn-primary);
     font-size: var(--fs-description);
     line-height: var(--lh-description);
-    max-width: 148px;
     height: 55px;
     padding: 18px 40px;
     border-radius: var(--border-radius-large);
+    text-decoration: none;
+    white-space: nowrap;
 }
 
 .btn-faq:hover {

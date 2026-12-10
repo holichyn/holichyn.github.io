@@ -126,6 +126,34 @@
     color: var(--color-link-accent-hover);
 }
 
+/*CTA-Banner*/
+.section-cta-banner {
+    padding: 20px;
+}
+
+.cta-banner {
+    position: relative;
+    min-height: 580px;
+    border-radius: 24px;
+    display: flex;
+    padding: 50px 60px;
+    background-image: url(../images/cta-banner.jpg);
+}
+
+.cta-banner-content {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 32px;
+}
+
+.cta-banner-title {
+    max-width: 650px;
+    margin-bottom: 10px;
+}
+
+
 /*Team-Matter*/
 .section-team-matter {
     padding: 80px;
@@ -236,7 +264,7 @@
 }
 
 .instagram-caption {
-    color: var(--color-text-description-light);
+    color: var(--color-text-description-dark);
 }
 
 .instagram-grid img {
