@@ -31,7 +31,7 @@ body {
 .display-title {
     font-size: var(--fs-display-title);
     line-height: var(--lh-xs);
-    color: var(--color-text-display-title);
+    color: var(--color-text-display-title-dark);
 }
 
 .section-title {
