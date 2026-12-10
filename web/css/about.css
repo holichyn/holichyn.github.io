@@ -1,0 +1,44 @@
+.about-intro {
+    padding: 170px 0 80px;
+}
+
+.about-container {
+    max-width: 85%;
+    margin: 0 auto;
+}
+
+.about-heading {
+    margin-bottom: 40px;
+}
+
+.about-header {
+    margin-bottom: 30px;
+}
+
+.about-header-title {
+    max-width: 600px;
+
+}
+
+.about-heading-description {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.about-text {
+    flex: 1;
+    border-top: var(--border);
+    padding-top: 40px;
+}
+
+.about-text .description {
+    max-width: 624px;
+    color: var(--color-text-description-dark);
+}
+
+.about-header-image img {
+    width: 100%;
+    display: block;
+    border-radius: 24px;
+}
