@@ -90,6 +90,20 @@
     background-color: var(--color-btn-icon-hover);
 }
 
+.btn-overview {
+    background-color: var(--color-btn-overview);
+    color: var(--color-btn-text);
+    border: var(--border);
+    border-radius: var(--border-radius-large);
+    text-decoration: none;
+    transition: var(--transition-button);
+    padding: 15px 25px;
+}
+
+.btn-overview:hover {
+    background-color: var(--color-btn-overview-hover);
+}
+
 /* Link Styles */
 .link-contact-info,
 .link-inline,

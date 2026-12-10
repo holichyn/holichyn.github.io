@@ -40,6 +40,12 @@ body {
     color: var(--color-text-section-title);
 }
 
+.section-title-highlight {
+    font-size: var(--fs-section-title);
+    line-height: var(--lh-xs);
+    color: var(--color-text-section-highlight);
+}
+
 .title {
     font-size: var(--fs-title);
     line-height: var(--lh-xs);
@@ -94,6 +100,12 @@ body {
 .description {
     font-size: var(--fs-description);
     line-height: var(--lh-lg);
+}
+
+.description-dark {
+    font-family: var(--font-description);
+    font-weight: var(--font-weight-normal);
+    color: var(--color-text-description-dark);
 }
 
 input {
