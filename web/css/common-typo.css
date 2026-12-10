@@ -77,6 +77,10 @@ body {
     line-height: var(--lh-xs);
 }
 
+.sub-title {
+    letter-spacing: 1px;
+}
+
 /* === DESCRIPTION-FONT CLASSES === */
 .description,
 .input,
