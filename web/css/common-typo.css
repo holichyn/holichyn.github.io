@@ -43,6 +43,7 @@ body {
 .title {
     font-size: var(--fs-title);
     line-height: var(--lh-xs);
+    color: var(--color-text-display-title-light);
 }
 
 .faq-text {
@@ -87,7 +88,7 @@ body {
 .info {
     font-family: var(--font-description);
     font-weight: var(--font-weight-normal);
-    color: var(--color-text-description-dark);
+    color: var(--color-text-description-light);
 }
 
 .description {
