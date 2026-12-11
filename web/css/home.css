@@ -88,7 +88,75 @@
     gap: 1px;
 }
 
-/*Section Brand Services*/
+/*Cases Speak*/
+.section-cases-speak {
+    padding: 20px;
+}
+
+.cases-card {
+    background-color: var(--color-bg-cases-speak);
+    border-radius: 30px;
+    padding: 150px 64px;
+}
+
+.cases-heading {
+    margin-bottom: 80px;
+}
+
+.cases-list {
+    padding-top: 70px;
+}
+
+.case-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 48px;
+    padding: 48px 0;
+    border-top: 1px solid var(--color-text-description-light);
+}
+
+.case-row:first-child {
+    padding-top: 0;
+    border-top: none;
+}
+
+.case-row:last-child {
+    padding-bottom: 0;
+}
+
+.case-info {
+    width: 25%;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.case-title {
+    max-width: 200px;
+    color: var(--color-text-title-dark);
+}
+
+.case-desc {
+    color: var(--color-text-description-dark);
+}
+
+.case-media {
+    width: 75%;
+    max-width: 1025px;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.case-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: inline-block;
+
+}
+
+/*Brand Services*/
 .section-brand-services {
     padding: 150px 80px;
 }
@@ -234,8 +302,7 @@
 }
 
 .instagram-icon {
-    width: 26px;
-    height: 26px;
+    width: var(--icon-instagram);
     fill: currentColor;
     color: var(--color-text-title-dark);
     margin-bottom: 24px;
