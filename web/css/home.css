@@ -96,7 +96,7 @@
 .cases-card {
     background-color: var(--color-bg-cases-speak);
     border-radius: 30px;
-    padding: 150px 64px;
+    padding: 120px 64px;
 }
 
 .cases-heading {
@@ -153,7 +153,17 @@
     height: 100%;
     object-fit: cover;
     display: inline-block;
+}
 
+.btn-case {
+    display: block;
+    margin-top: 35px;
+}
+
+.btn-case img {
+    width: 18px;
+    height: auto;
+    display: block;
 }
 
 /*Brand Services*/

@@ -49,7 +49,7 @@ body {
 .title {
     font-size: var(--fs-title);
     line-height: var(--lh-xs);
-    color: var(--color-text-display-title-light);
+    color: var(--color-text-title-light);
 }
 
 .faq-text {
