@@ -96,7 +96,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 24px;
+    border-radius: var(--border-radius-medium);
 }
 
 .feature-box {
@@ -168,7 +168,7 @@
 .overview-card {
     width: 40%;
     background-color: var(--color-bg-primary);
-    border-radius: 24px;
+    border-radius: var(--border-radius-medium);
     padding: 40px;
     display: flex;
     flex-direction: column;
@@ -194,7 +194,7 @@
 .stat-card {
     height: calc((100% - 18px) / 2);
     background-color: var(--color-bg-card-light);
-    border-radius: 24px;
+    border-radius: var(--border-radius-medium);
     padding: 30px;
     display: flex;
     flex-direction: column;
@@ -208,4 +208,54 @@
 .overview-info {
     color: var(--color-text-title-dark);
     margin-bottom: 8px;
+}
+
+/* === MISSION SECTION === */
+.about-mission {
+    width: 100%;
+    padding: 80px 0;
+}
+
+.mission-container {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.mission-heading {
+    margin-bottom: 60px;
+}
+
+.mission-header {
+    margin-bottom: 20px;
+}
+
+.mission-title-heading {
+    max-width: 650px;
+}
+
+.mission-image {
+    margin-bottom: 40px;
+}
+
+.mission-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: var(--border-radius-medium);
+}
+
+.mission-item {
+    padding-bottom: 45px;
+    margin-bottom: 45px;
+    border-bottom: var(--border);
+}
+
+.mission-purpose {
+    color: var(--color-text-section-highlight-accent);
+    margin-bottom: 18px;
+}
+
+.content-title {
+    max-width: 750px;
+    margin-bottom: 18px;
 }

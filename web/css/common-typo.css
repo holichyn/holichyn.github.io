@@ -8,6 +8,7 @@ body {
 /* === HEADINGS & HEADING-FONT CLASSES === */
 .hero-title,
 .display-title,
+.creative-title,
 .section-title,
 .title,
 .faq-text,
@@ -34,6 +35,12 @@ body {
     color: var(--color-text-display-title-dark);
 }
 
+.creative-title {
+    font-size: var(--fs-creative-title);
+    line-height: var(--lh-xs);
+    color: var(--color-text-display-title-light);
+}
+
 .section-title {
     font-size: var(--fs-section-title);
     line-height: var(--lh-xs);
@@ -44,6 +51,12 @@ body {
     font-size: var(--fs-section-title);
     line-height: var(--lh-xs);
     color: var(--color-text-section-highlight);
+}
+
+.mission-title {
+    font-size: var(--fs-section-title);
+    line-height: var(--lh-xs);
+    color: var(--color-text-section-highlight-accent);
 }
 
 .title {
