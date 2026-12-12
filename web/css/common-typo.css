@@ -80,9 +80,22 @@ body {
     line-height: var(--lh-sm);
 }
 
+.feature-title-team {
+    font-size: var(--fs-feature-title);
+    font-family: var(--font-description);
+    font-weight: var(--font-weight-normal);
+    color: var(--color-text-description-light);
+}
+
 .small-title {
     font-size: var(--fs-small-title);
     line-height: var(--lh-sm);
+}
+
+.small-title-team {
+    font-family: var(--font-description);
+    font-weight: var(--font-weight-normal);
+    color: var(--color-text-description-light);
 }
 
 .nav-item,

@@ -259,3 +259,71 @@
     max-width: 750px;
     margin-bottom: 18px;
 }
+
+/* === TEAM SECTION === */
+.about-creative {
+    width: 100%;
+    padding: 80px 0;
+}
+
+.creative-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.team-title {
+    margin-bottom: 45px;
+}
+
+.middle-title {
+    margin-bottom: 30px;
+}
+
+.creative-team {
+    display: flex;
+    gap: 25px;
+    width: 100%;
+}
+
+.team-card {
+    width: calc((100% - 75px) / 4);
+}
+
+.team-image {
+    margin-bottom: 15px;
+}
+
+.team-image img {
+    width: 100%;
+    display: block;
+    border-radius: var(--border-radius-medium);
+}
+
+/* === CREATIVE TEAM SUBSECTION === */
+.middle-title-second {
+    margin: 60px 0 30px;
+}
+
+.creative-team-sub {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 24px;
+}
+
+.creative-team-sub .team-card {
+    width: calc((100% - 48px) / 3);
+}
+
+.creative-team-sub .team-image {
+    margin-bottom: 25px;
+}
+
+.creative-team-sub .team-image img {
+    width: 100%;
+    display: block;
+    border-radius: var(--border-radius-medium);
+}
+
+.creative-team-sub .name {
+    margin-bottom: 8px;
+}
