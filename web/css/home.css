@@ -382,6 +382,7 @@
 .team-heading {
     color: var(--color-text-display-title-light);
     margin: 0 0 90px;
+    text-align: center;
 }
 
 .team-grid {
@@ -478,7 +479,7 @@
 }
 
 .instagram-handle {
-    color: var(----color-text-title-dark);
+    color: var(--color-text-title-dark);
     margin: 0;
 }
 
@@ -607,11 +608,63 @@
         max-width: 650px;
     }
 
-    .cta-banner-btn {
-        flex-shrink: 0;
+    .section-team-matter {
+        padding: 80px 40px;
+    }
+
+    .team-heading {
+        margin-bottom: 48px;
+    }
+
+    .team-grid {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .team-card {
+        width: calc((100% - 30px) / 2);
+    }
+
+    .team-media {
+        max-width: 100%;
+        margin: 20px 0px;
+    }
+
+    .team-name {
+        font-size: var(--fs-small-title-tablet);
+    }
+
+    .section-instagram-feed {
+        padding: 40px;
+    }
+
+    .instagram-layout,
+    .instagram-grid {
+        gap: 20px;
+    }
+
+    .instagram-grid img {
+        width: calc((100% - 20px) / 2);
+    }
+
+    .instagram-card {
+        padding: 40px 28px;
+        border-radius: 20px;
+    }
+
+    .instagram-title {
+        font-size: var(--fs-title-tablet);
+    }
+
+    .instagram-grid img {
+        border-radius: 20px;
+    }
+
+    .instagram-icon {
+        width: 22px;
+        height: 22px;
     }
 }
-
 
 /* Mobile Style*/
 @media screen and (max-width: 767px) {
@@ -744,5 +797,57 @@
 
     .cta-banner-title {
         font-size: var(--fs-section-title-mobile);
+    }
+
+    .section-team-matter {
+        padding: 60px 20px;
+    }
+
+    .team-heading {
+        margin-bottom: 32px;
+    }
+
+    .team-grid {
+        gap: 16px;
+    }
+
+    .team-card {
+        width: calc((100% - 20px) / 2);
+    }
+
+    .team-media {
+        margin-bottom: 12px;
+        border-radius: 20px;
+    }
+
+    .team-name {
+        font-size: var(--fs-small-title-mobile);
+    }
+
+    .section-instagram-feed {
+        padding: 40px 20px;
+    }
+
+    .instagram-layout {
+        flex-direction: column;
+    }
+
+    .instagram-card,
+    .instagram-grid {
+        width: 100%;
+    }
+
+    .instagram-card {
+        gap: 24px;
+        border-radius: 20px;
+    }
+
+    .instagram-card::before {
+        display: none;
+    }
+
+    .instagram-title {
+        font-size: var(--fs-title-mobile);
+        margin-bottom: 12px;
     }
 }
