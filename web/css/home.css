@@ -23,6 +23,7 @@
     margin: 0 auto;
     gap: 80px;
     padding: 0 80px;
+
 }
 
 .hero-meta .sub-title {
@@ -32,6 +33,7 @@
 .hero-col-left,
 .hero-col-right {
     flex: 1;
+    max-width: 500px;
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -88,6 +90,7 @@
 .hero-scroll-arrow {
     margin-top: 85px;
     width: 50px;
+    height: 50px;
     align-self: flex-end;
     height: auto;
     display: block;
@@ -493,9 +496,51 @@
     border-radius: 24px;
 }
 
-
 /* Tablet Style*/
 @media screen and (max-width: 1278px) {
+    .hero-heading {
+        padding-top: 80px;
+        padding-left: 15px;
+        text-align: left;
+    }
+
+    .hero-visual {
+        padding: 0 30px;
+        gap: 32px;
+    }
+
+    .hero-col-left,
+    .hero-col-right {
+        padding-top: 20px;
+        padding-bottom: 40px;
+        gap: 32px;
+    }
+
+    .hero-col-left {
+        min-width: 240px;
+    }
+
+    .lead-text {
+        font-size: var(--fs-lead-text-tablet);
+    }
+
+    .feature-title {
+        font-size: var(--fs-feature-title-tablet);
+    }
+
+    .hero-portrait {
+        max-width: 340px;
+        margin-top: -70px;
+    }
+
+    .hero-portrait img {
+        height: 390px;
+    }
+
+    .hero-scroll-arrow {
+        width: 40px;
+    }
+
 
     .running-logo {
         padding: 20px 0;
@@ -668,6 +713,52 @@
 
 /* Mobile Style*/
 @media screen and (max-width: 766px) {
+    .hero-heading {
+        padding-bottom: 50px;
+    }
+
+    .lead-text.hero-desc {
+        font-size: var(--fs-lead-text-mobile);
+    }
+
+    .feature-title.hero-desc {
+        font-size: var(--fs-feature-title-mobile);
+    }
+
+    .hero-visual {
+        flex-direction: column;
+        padding: 0 20px;
+        gap: 32px;
+    }
+
+
+    .hero-portrait {
+        order: -1;
+        max-width: 100%;
+        transform: none;
+        margin-top: -16px;
+    }
+
+    .hero-portrait img {
+        height: auto;
+    }
+
+    .hero-col-left,
+    .hero-col-right {
+        padding: 0;
+        gap: 24px;
+    }
+
+    .hero-desc {
+        padding-top: 0;
+    }
+
+    .hero-scroll-arrow {
+        margin-top: 24px;
+        align-self: flex-start;
+        width: 36px;
+    }
+
     .running-logo {
         padding: 15px 0;
     }
