@@ -1,5 +1,4 @@
-/* Hero Section */
-
+/* === HERO SECTION === */
 .container {
     max-width: 1521px;
     margin: 0 auto;
@@ -74,7 +73,7 @@
     gap: 5px;
 }
 
-/*Running Logo*/
+/* === RUNNING LOGO === */
 .running-logo {
     background-color: var(--color-bg-running-logo);
     padding: 30px 0;
@@ -88,7 +87,45 @@
     gap: 1px;
 }
 
-/*Cases Speak*/
+/* === BRAND SERVICES === */
+.section-brand-services {
+    padding: 150px 80px;
+}
+
+.services-header {
+    margin-bottom: 30px;
+}
+
+.services-heading {
+    max-width: 600px;
+    margin-bottom: 60px;
+}
+
+.services-list {
+    border-top: 1px solid var(--color-border-accent);
+    padding-top: 36px;
+}
+
+.service-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 36px 0;
+    border-bottom: var(--border);
+}
+
+.service-arrow {
+    max-width: 33px;
+    fill: currentColor;
+    color: var(--color-link-primary);
+    transition: var(--transition-link)
+}
+
+.service-row:hover .service-arrow {
+    color: var(--color-link-accent-hover);
+}
+
+/* === CASES SPEAK === */
 .section-cases-speak {
     padding: 20px;
 }
@@ -166,45 +203,119 @@
     display: block;
 }
 
-/*Brand Services*/
-.section-brand-services {
-    padding: 150px 80px;
+/* === CREATIVE AGENCY === */
+.section-creative-agency {
+    padding: 120px 100px;
+    background-image: url(../images/bg-creative-ageny.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
-.services-header {
-    margin-bottom: 30px;
+.agency-sub-title {
+    margin-bottom: 20px;
 }
 
-.services-heading {
-    max-width: 600px;
-    margin-bottom: 60px;
-}
-
-.services-list {
-    border-top: 1px solid var(--color-border-accent);
-    padding-top: 36px;
-}
-
-.service-row {
+.agency-header {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    padding: 36px 0;
-    border-bottom: var(--border);
+    align-items: flex-start;
+    margin-bottom: 84px;
 }
 
-.service-arrow {
-    max-width: 33px;
-    fill: currentColor;
-    color: var(--color-link-primary);
-    transition: var(--transition-link)
+.agency-title-group,
+.agency-desc-group {
+    max-width: 600px;
 }
 
-.service-row:hover .service-arrow {
-    color: var(--color-link-accent-hover);
+.agency-desc-group {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
 }
 
-/*CTA-Banner*/
+.agency-cards {
+    display: flex;
+    justify-content: center;
+    padding: 16px 0;
+}
+
+.agency-card {
+    width: 25%;
+    border-radius: 35px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transform: rotate(5deg);
+    transition: var(--transition-link);
+    margin-left: -25px;
+}
+
+.agency-card:nth-child(1) {
+    z-index: 1;
+}
+
+.agency-card:nth-child(2) {
+    z-index: 2;
+}
+
+.agency-card:nth-child(3) {
+    z-index: 3;
+}
+
+.agency-card:nth-child(4) {
+    z-index: 4;
+}
+
+.agency-card:hover {
+    transform: rotate(-4deg);
+}
+
+.agency-card-dark {
+    background-color: var(--color-bg-card-dark);
+}
+
+.agency-card-light {
+    background-color: var(--color-bg-card-light);
+    color: var(--color-text-title-dark);
+}
+
+.stat-num-dark {
+    color: var(--color-text-title-dark)
+}
+
+.agency-stat-line {
+    height: 0.5px;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+.agency-card-dark .agency-stat-line {
+    background-color: var(--color-bg-card-light);
+}
+
+.agency-card-light .agency-stat-line {
+    background-color: var(--color-bg-card-dark);
+}
+
+.agency-stat-label {
+    margin-top: 16px;
+}
+
+.agency-card-media {
+    padding: 0;
+}
+
+.agency-card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 35px;
+}
+
+/* === CTA BANNER === */
 .section-cta-banner {
     padding: 20px;
 }
@@ -232,7 +343,7 @@
 }
 
 
-/*Team-Matter*/
+/* === TEAM MATTER === */
 .section-team-matter {
     padding: 80px;
 }
@@ -274,7 +385,7 @@
     color: var(--color-text-description-light);
 }
 
-/*Instagram Feed*/
+/* === INSTAGRAM FEED === */
 .section-instagram-feed {
     padding: 50px 80px;
 }
