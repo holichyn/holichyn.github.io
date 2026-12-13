@@ -43,7 +43,7 @@ body {
 
 .section-title {
     font-size: var(--fs-section-title);
-    line-height: var(--lh-xs);
+    line-height: var(--lh-sm);
     color: var(--color-text-section-title);
 }
 

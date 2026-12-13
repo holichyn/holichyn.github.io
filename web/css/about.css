@@ -146,7 +146,7 @@
 .overview-description {
     max-width: 650px;
     padding-top: 20px;
-    margin-left: 48%;
+    margin-left: auto;
 }
 
 .overview-content {
@@ -326,4 +326,232 @@
 
 .creative-team-sub .name {
     margin-bottom: 8px;
+}
+
+@media screen and (max-width: 1278px) {
+    .about-intro {
+        padding: 100px 0 60px;
+    }
+
+    .about-container {
+        max-width: 95%;
+        margin: 0 auto;
+    }
+
+    .about-heading {
+        margin-bottom: 35px;
+    }
+
+    .about-header {
+        margin-bottom: 24px;
+    }
+
+    .about-header-title {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .about-heading-description {
+        gap: 24px;
+        margin-bottom: 40px;
+    }
+
+    .about-text {
+        padding-top: 35px;
+    }
+
+    /* === TEXT ROLL SECTION === */
+    .roll-item {
+        font-size: var(--fs-title-tablet)
+    }
+
+    /* === FEATURE SECTION === */
+    .about-feature {
+        padding: 60px 0;
+    }
+
+    .feature-container {
+        width: 95%;
+        margin: 0 auto;
+    }
+
+    .feature-heading {
+        margin-bottom: 30px;
+    }
+
+    .feature-header {
+        margin-bottom: 16px;
+    }
+
+    .title-header {
+        max-width: 450px;
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .feature-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    /* Feature image */
+    .feature-image {
+        width: 100%;
+    }
+
+    .feature-box {
+        gap: 16px;
+    }
+
+    .feature-card {
+        width: calc((100% - 16px) / 2);
+        max-width: none;
+        min-height: 215px;
+    }
+
+    .info-title {
+        font-size: var(--fs-feature-title-tablet);
+        margin-bottom: 6px;
+    }
+
+    /* === OVERVIEW SECTION === */
+    .about-overview {
+        padding: 70px 0;
+    }
+
+    .overview-container {
+        width: 95%;
+    }
+
+    .overview-heading {
+        max-width: 100%;
+        margin-bottom: 70px;
+    }
+
+    .overview-header,
+    .section-title-highlight {
+        max-width: 1100px;
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .overview-card {
+        width: 35%;
+        padding: 30px;
+    }
+
+    .overview-card .lead-text {
+        font-size: var(--fs-lead-text-tablet);
+    }
+
+    .overview-stats {
+        width: 32%;
+        gap: 30px;
+    }
+
+    .stat-card {
+        height: calc((100% - 30px) / 2);
+        padding: 24px;
+    }
+
+    .stat-number {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .overview-info {
+        font-size: var(--fs-feature-title-tablet);
+    }
+
+    /* === MISSION SECTION === */
+    .about-mission {
+        padding: 60px 0;
+    }
+
+    .mission-container {
+        width: 86%;
+    }
+
+    .mission-heading {
+        margin-bottom: 40px;
+    }
+
+    .mission-header {
+        margin-bottom: 15px;
+    }
+
+    .mission-title,
+    .mission-title-heading {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .mission-item {
+        padding-bottom: 30px;
+        margin-bottom: 30px;
+    }
+
+    .mission-purpose {
+        margin-bottom: 12px;
+    }
+
+    .content-title {
+        max-width: 550px;
+        font-size: var(--fs-title-tablet);
+        margin-bottom: 12px;
+    }
+
+    /* === TEAM SECTION === */
+    .about-creative {
+        padding: 60px 0;
+    }
+
+    .creative-container {
+        width: 95%;
+    }
+
+    .team-title {
+        font-size: var(--fs-creative-title-tablet);
+        margin-bottom: 35px;
+    }
+
+    .creative-team {
+        display: flex;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .team-card {
+        width: calc((100% - 60px) / 4);
+    }
+
+    .middle-title {
+        font-size: var(--fs-faq-text-tablet);
+        margin: 45px 0 30px;
+    }
+
+    .name {
+        font-size: var(--fs-feature-title-tablet);
+    }
+
+    .team-position {
+        font-size: var(--fs-small-title-tablet);
+    }
+
+    .creative-team-sub {
+        gap: 35px 20px;
+        width: 100%;
+    }
+
+    .creative-team-sub .team-card {
+        width: calc((100% - 40px) / 3);
+    }
+
+    .creative-team-sub .team-image {
+        margin-bottom: 20px;
+    }
+
+    .creative-team-sub .name {
+        font-size: var(--fs-faq-text-tablet);
+        margin-bottom: 4px;
+    }
+
+    .team-position-sub {
+        font-size: var(--fs-feature-title-tablet);
+    }
 }
