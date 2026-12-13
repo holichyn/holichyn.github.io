@@ -72,6 +72,8 @@
     padding: 18px 40px;
     border-radius: var(--border-radius-large);
     text-decoration: none;
+    display: flex;
+    justify-content: center;
     white-space: nowrap;
 }
 
