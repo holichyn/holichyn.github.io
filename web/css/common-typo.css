@@ -98,6 +98,13 @@ body {
     color: var(--color-text-description-light);
 }
 
+.small-title-label {
+    font-size: var(--fs-small-title);
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-normal);
+    color: var(--color-text-description-light);
+}
+
 .nav-item,
 .btn-primary {
     font-size: var(--fs-nav-item);

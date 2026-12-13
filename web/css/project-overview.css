@@ -1,0 +1,60 @@
+.project-overview-intro {
+    width: 100%;
+    padding: 150px 0;
+}
+
+.project-overview-container {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.project-overview-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: var(--border);
+}
+
+.project-title {
+    width: 50%;
+    margin: 0;
+}
+
+.project-description {
+    width: 43%;
+    margin: 0;
+}
+
+.project-overview-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 45px 30px 80px;
+}
+
+.project-lead {
+    width: 45%;
+    margin: 0;
+}
+
+.project-overview-details {
+    width: 50%;
+    display: flex;
+    gap: 30px;
+}
+
+.project-detail {
+    width: calc((100% - 60px) / 3);
+}
+
+.project-detail-label {
+    margin-bottom: 8px;
+}
+
+.project-overview-image img {
+    width: 100%;
+    display: block;
+    border-radius: var(--border-radius-large);
+}
