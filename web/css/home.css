@@ -24,7 +24,6 @@
     margin: 0 auto;
     gap: 80px;
     padding: 0 80px;
-
 }
 
 .hero-meta .sub-title {
@@ -34,6 +33,7 @@
 .hero-col-left,
 .hero-col-right {
     flex: 1;
+    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -53,10 +53,10 @@
 }
 
 .hero-portrait {
-    max-width: 400px;
+    max-width: 450px;
     flex-shrink: 0;
-    transform: rotate(15deg);
-    margin-top: -90px;
+    transform: rotate(16deg);
+    margin-top: -99px;
 }
 
 .hero-portrait img {
@@ -71,6 +71,27 @@
     text-decoration: none;
     border-color: var(--color-text-title);
     gap: 5px;
+}
+
+.hero-showcase-tag {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.hero-scroll-arrow {
+    margin-top: 85px;
+    width: 50px;
+    align-self: flex-end;
+    height: auto;
+    display: block;
+    cursor: pointer;
+    transition: var(--transition-link);
+}
+
+.hero-scroll-arrow:hover {
+    color: var(--color-link-secondary-hover);
 }
 
 /* === RUNNING LOGO === */
