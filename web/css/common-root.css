@@ -90,12 +90,8 @@
     --icon-contact: 18px;
 
     /* Font Sizes */
-    --fs-hero-title: 280px;
-    --fs-hero-title-tablet: 245px;
-    --fs-hero-title-mobile: 142px;
-    --fs-display-title: 230px;
-    --fs-display-title-tablet: 200px;
-    --fs-display-title-mobile: 120px;
+    --fs-hero-title: 18.40vw;
+    --fs-display-title: 14.80vw;
     --fs-creative-title: 200px;
     --fs-creative-title-tablet: 160px;
     --fs-creative-title-mobile: 100px;

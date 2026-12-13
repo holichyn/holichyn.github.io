@@ -8,7 +8,6 @@
     position: relative;
     background-image: url("../images/background-hero.jpg");
     background-size: cover;
-    background-size: 100%;
     background-position: center;
     background-repeat: no-repeat;
 }
@@ -67,6 +66,12 @@
     display: block;
 }
 
+.social-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
 .social-group .btn-social-media {
     text-decoration: none;
     border-color: var(--color-text-title);
@@ -118,7 +123,7 @@
 }
 
 .services-heading {
-    max-width: 600px;
+    max-width: 650px;
     margin-bottom: 60px;
 }
 
@@ -188,6 +193,7 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 20px;
 }
 
 .case-title {
@@ -480,4 +486,114 @@
     aspect-ratio: 1 / 1;
     object-fit: cover;
     border-radius: 24px;
+}
+
+
+/* Tablet Style*/
+@media screen and (max-width: 1278px) {
+
+    .running-logo {
+        padding: 20px 0;
+    }
+
+    .section-brand-services {
+        padding: 110px 30px;
+    }
+
+    .services-header {
+        margin-bottom: 20px;
+    }
+
+    .services-list {
+        padding-top: 0px;
+    }
+
+    .services-heading {
+        font-size: var(--fs-section-title-tablet);
+        max-width: 700px;
+        margin-bottom: 35px;
+    }
+
+    .service-row {
+        padding: 40px 0;
+    }
+
+    .service-row .title {
+        font-size: var(--fs-title-tablet);
+    }
+
+    .service-arrow {
+        width: 28px;
+        height: auto;
+    }
+
+    .section-cases-speak {
+        padding: 0px;
+    }
+
+    .cases-card {
+        background-color: var(--color-bg-cases-speak);
+        border-radius: 0;
+        padding: 0;
+    }
+
+    .cases-heading {
+        margin-bottom: 80px;
+    }
+
+    .cases-card {
+        padding: 80px 35px;
+    }
+
+    .cases-heading {
+        margin-bottom: 50px;
+    }
+
+    .cases-list {
+        padding-top: 40px;
+    }
+
+    .case-row {
+        gap: 32px;
+        padding: 36px 0;
+    }
+
+    .case-title {
+        font-size: var(--fs-title-tablet);
+        max-width: 250px;
+    }
+}
+
+/* Mobile Style*/
+@media screen and (max-width: 767px) {
+    .running-logo {
+        padding: 15px 0;
+    }
+
+    .section-brand-services {
+        padding: 70px 20px;
+    }
+
+    .services-header {
+        margin-bottom: 20px;
+    }
+
+    .services-list {
+        padding-top: 0px;
+    }
+
+    .services-heading {
+        font-size: var(--fs-section-title-mobile);
+        margin-bottom: 35px;
+    }
+
+    .service-row {
+        padding: 25px 0;
+    }
+
+    .service-row .title {
+        max-width: 500px;
+        font-size: var(--fs-title-mobile);
+    }
+
 }
