@@ -1,6 +1,6 @@
 .project-overview-intro {
     width: 100%;
-    padding: 150px 0;
+    padding: 150px 0 100px;
 }
 
 .project-overview-container {
@@ -54,6 +54,82 @@
 }
 
 .project-overview-image img {
+    width: 100%;
+    display: block;
+    border-radius: var(--border-radius-large);
+}
+
+/* Vision section */
+.vision-section {
+    width: 100%;
+    padding: 60px 0;
+}
+
+.vision-container {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.vision-heading {
+    width: 100%;
+}
+
+.vision-sub-title {
+    margin-bottom: 15px;
+}
+
+.vision-title {
+    width: 85%;
+    margin: 0;
+}
+
+.vision-description {
+    width: 43%;
+    margin: 60px 0 80px auto;
+}
+
+.vision-image img {
+    width: 100%;
+    display: block;
+    border-radius: var(--border-radius-large);
+}
+
+/* Company stats section */
+.company-stats {
+    width: 100%;
+    padding: 60px 0;
+}
+
+.stats-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.stats-section {
+    text-align: left;
+}
+
+.stats-label {
+    margin-bottom: 8px;
+}
+
+/* Stats gallery */
+.stats-gallery {
+    width: 85%;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+    padding-top: 100px;
+}
+
+.stats-gallery-item {
+    width: 50%;
+}
+
+.stats-gallery-item img {
     width: 100%;
     display: block;
     border-radius: var(--border-radius-large);

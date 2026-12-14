@@ -38,7 +38,7 @@
 .btn-social-media {
     font-family: var(--font-description);
     font-size: var(--fs-btn-social);
-    line-height: var(--lh-btn-social);
+    line-height: var(--lh-md);
     height: 31px;
     padding: 6px 13px;
     border-radius: var(--border-radius-small);
@@ -51,7 +51,7 @@
 .btn-header {
     background-color: var(--color-btn-primary);
     font-size: var(--fs-info);
-    line-height: var(--lh-info);
+    line-height: var(--lh-md);
     max-width: 115px;
     height: 43px;
     padding: 12px 17px;
@@ -67,7 +67,7 @@
 .btn-primary {
     background-color: var(--color-btn-primary);
     font-size: var(--fs-description);
-    line-height: var(--lh-description);
+    line-height: var(--lh-lg);
     height: 55px;
     padding: 18px 40px;
     border-radius: var(--border-radius-large);
@@ -127,14 +127,14 @@
 }
 
 .link-contact-info {
-    font-size: var(--fs-h4);
-    line-height: var(--lh-h4);
+    font-size: var(--fs-title);
+    line-height: var(--lh-xs);
 }
 
 .link-map,
 .link-inline {
     font-size: var(--fs-nav-item);
-    line-height: var(--lh-nav-item);
+    line-height: var(--lh-xs);
     transition: var(--transition-link);
 }
 
@@ -142,7 +142,7 @@
     color: var(--color-link-secondary);
     font-weight: var(--font-weight-normal);
     font-size: var(--fs-nav-item);
-    line-height: var(--lh-nav-item);
+    line-height: var(--lh-xs);
 }
 
 .link-service-email:hover {
@@ -152,8 +152,8 @@
 .link-project-email {
     color: var(--color-link-accent);
     font-weight: var(--font-weight-medium);
-    font-size: var(--fs-h4);
-    line-height: var(--lh-h4);
+    font-size: var(--fs-title);
+    line-height: var(--lh-xs);
 }
 
 .link-project-email:hover {
@@ -165,7 +165,7 @@
     font-family: var(--font-description);
     font-weight: var(--font-weight-normal);
     font-size: var(--fs-input);
-    line-height: var(--lh-input);
+    line-height: var(--lh-lg);
     color: var(--color-text-field);
     border-color: var(--color-border);
     padding: 13px 14px;
@@ -205,25 +205,25 @@
     }
 
     .link-contact-info {
-        font-size: var(--fs-h6);
-        line-height: var(--lh-h6);
+        font-size: var(--fs-feature-title-tablet);
+        line-height: var(--lh-sm);
     }
 
     .link-inline {
-        font-size: var(--fs-feature-title);
-        line-height: var(--lh-feature-title);
+        font-size: var(--fs-feature-title-tablet);
+        line-height: var(--lh-sm);
     }
 
     .link-project-email {
-        font-size: var(--fs-h4);
-        line-height: var(--lh-h4);
+        font-size: var(--fs-title-tablet);
+        line-height: var(--lh-xs);
     }
 }
 
 @media screen and (max-width: 766px) {
     .btn-primary {
         font-size: var(--fs-input);
-        line-height: var(--lh-input);
+        line-height: var(--lh-lg);
         padding: 14px 32px;
         max-width: 128px;
         height: 47px;
