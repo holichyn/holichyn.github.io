@@ -514,8 +514,7 @@
     .hero-col-left,
     .hero-col-right {
         max-width: 380px;
-        padding-top: 20px;
-        padding-bottom: 0px;
+        padding: 20px 0 0;
         gap: 32px;
     }
 
@@ -570,20 +569,13 @@
         height: auto;
     }
 
-    .section-cases-speak {
-        padding: 0px;
+    .section-cases-speak,
+    .section-cta-banner {
+        padding: 0;
     }
 
     .cases-card {
         border-radius: 0;
-        padding: 0;
-    }
-
-    .cases-heading {
-        margin-bottom: 80px;
-    }
-
-    .cases-card {
         padding: 80px 35px;
     }
 
@@ -614,28 +606,19 @@
         margin-bottom: 35px;
     }
 
-    .agency-heading {
-        font-size: var(--fs-section-title-tablet);
-    }
-
+    .agency-heading,
     .stat-num-light,
     .stat-num-dark {
         font-size: var(--fs-section-title-tablet);
     }
 
-    .agency-stat-label {
+    .agency-stat-label,
+    .team-name {
         font-size: var(--fs-small-title-tablet);
-    }
-
-    .section-cta-banner {
-        padding: 0px;
     }
 
     .cta-banner {
         border-radius: 0;
-    }
-
-    .cta-banner {
         min-height: 400px;
         padding: 30px;
     }
@@ -664,11 +647,7 @@
 
     .team-media {
         max-width: 100%;
-        margin: 20px 0px;
-    }
-
-    .team-name {
-        font-size: var(--fs-small-title-tablet);
+        margin: 20px 0;
     }
 
     .section-instagram-feed {
@@ -680,21 +659,18 @@
         gap: 20px;
     }
 
-    .instagram-grid img {
-        width: calc((100% - 20px) / 2);
-    }
-
     .instagram-card {
         padding: 40px 28px;
         border-radius: 20px;
     }
 
-    .instagram-title {
-        font-size: var(--fs-title-tablet);
+    .instagram-grid img {
+        width: calc((100% - 20px) / 2);
+        border-radius: 20px;
     }
 
-    .instagram-grid img {
-        border-radius: 20px;
+    .instagram-title {
+        font-size: var(--fs-title-tablet);
     }
 
     .instagram-icon {
@@ -756,17 +732,8 @@
         padding: 70px 20px;
     }
 
-    .services-header {
-        margin-bottom: 20px;
-    }
-
-    .services-list {
-        padding-top: 0px;
-    }
-
     .services-heading {
         font-size: var(--fs-section-title-mobile);
-        margin-bottom: 35px;
     }
 
     .service-row {
@@ -797,7 +764,11 @@
     }
 
     .case-info,
-    .case-media {
+    .case-media,
+    .agency-title-group,
+    .agency-desc-group,
+    .instagram-card,
+    .instagram-grid {
         width: 100%;
         max-width: 100%;
     }
@@ -811,7 +782,8 @@
         max-width: none;
     }
 
-    .section-creative-agency {
+    .section-creative-agency,
+    .section-team-matter {
         padding: 60px 20px;
     }
 
@@ -821,12 +793,8 @@
         margin-bottom: 40px;
     }
 
-    .agency-title-group,
-    .agency-desc-group {
-        max-width: 100%;
-    }
-
-    .agency-heading {
+    .agency-heading,
+    .cta-banner-title {
         font-size: var(--fs-section-title-mobile);
     }
 
@@ -855,8 +823,12 @@
         border-radius: 0;
     }
 
-    .agency-stat-label {
+    .agency-stat-label,
+    .team-name {
         font-size: var(--fs-small-title-mobile);
+    }
+
+    .agency-stat-label {
         margin-top: 12px;
     }
 
@@ -875,14 +847,6 @@
         gap: 20px;
     }
 
-    .cta-banner-title {
-        font-size: var(--fs-section-title-mobile);
-    }
-
-    .section-team-matter {
-        padding: 60px 20px;
-    }
-
     .team-heading {
         margin-bottom: 32px;
     }
@@ -896,12 +860,8 @@
     }
 
     .team-media {
-        margin-bottom: 12px;
+        margin: 0 0 12px;
         border-radius: 20px;
-    }
-
-    .team-name {
-        font-size: var(--fs-small-title-mobile);
     }
 
     .section-instagram-feed {
@@ -912,14 +872,8 @@
         flex-direction: column;
     }
 
-    .instagram-card,
-    .instagram-grid {
-        width: 100%;
-    }
-
     .instagram-card {
         gap: 24px;
-        border-radius: 20px;
     }
 
     .instagram-card::before {
