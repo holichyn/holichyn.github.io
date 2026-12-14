@@ -1,0 +1,67 @@
+.work-portfolio {
+    padding: 170px 80px 80px;
+}
+
+.work-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    margin-bottom: 64px;
+}
+
+.work-header .sub-title,
+.work-header .section-title {
+    flex: 1;
+}
+
+.work-header .sub-title {
+    padding-left: 50px;
+}
+
+.work-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+
+.work-row {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.work-card {
+    width: calc((100% - 24px) / 3);
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+}
+
+.work-row:hover .work-card {
+    flex: 1;
+}
+
+.work-row .work-card:hover {
+    flex: 2.8;
+}
+
+.work-thumb {
+    width: 100%;
+    height: 560px;
+    border-radius: 28px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.work-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.work-card .small-title {
+    margin-bottom: 6px;
+    white-space: nowrap;
+}
