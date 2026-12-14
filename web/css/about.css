@@ -3,7 +3,7 @@
 }
 
 .about-container {
-    max-width: 85%;
+    width: 85%;
     margin: 0 auto;
 }
 
@@ -17,7 +17,6 @@
 
 .about-header-title {
     max-width: 600px;
-
 }
 
 .about-heading-description {
@@ -65,7 +64,7 @@
 }
 
 .feature-container {
-    max-width: 1250px;
+    width: 75%;
     margin: 0 auto;
 }
 
@@ -134,7 +133,7 @@
 }
 
 .overview-container {
-    max-width: 1250px;
+    width: 75%;
     margin: 0 auto;
 }
 
@@ -217,7 +216,7 @@
 }
 
 .mission-container {
-    max-width: 1250px;
+    width: 75%;
     margin: 0 auto;
 }
 
@@ -267,7 +266,7 @@
 }
 
 .creative-container {
-    max-width: 1400px;
+    width: 83%;
     margin: 0 auto;
 }
 
@@ -334,7 +333,7 @@
     }
 
     .about-container {
-        max-width: 95%;
+        width: 95%;
         margin: 0 auto;
     }
 
