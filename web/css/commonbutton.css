@@ -154,6 +154,8 @@
     font-weight: var(--font-weight-medium);
     font-size: var(--fs-title);
     line-height: var(--lh-xs);
+    transition: var(--transition-button);
+    text-decoration: none;
 }
 
 .link-project-email:hover {

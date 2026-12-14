@@ -70,6 +70,13 @@ body {
     line-height: var(--lh-xs);
 }
 
+.faq-text-highlight {
+    font-size: var(--fs-faq-text);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--lh-xs);
+    color: var(--color-text-hero-title);
+}
+
 .lead-text {
     font-size: var(--fs-lead-text);
     line-height: var(--lh-sm);
@@ -78,6 +85,13 @@ body {
 .feature-title {
     font-size: var(--fs-feature-title);
     line-height: var(--lh-sm);
+}
+
+.feature-title-highlight {
+    font-size: var(--fs-feature-title);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--lh-sm);
+    color: var(--color-text-hero-title);
 }
 
 .feature-title-team {
