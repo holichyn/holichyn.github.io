@@ -59,7 +59,7 @@
     /* Button */
     --border-radius-small: 20px;
     --border-radius-medium: 24px;
-    --border-radius-large: 30px;
+    --border-radius-large: 33px;
     --border: 1px solid var(--color-border);
     --cursor: pointer;
     --transition-button: 0.3s ease;
