@@ -1,4 +1,5 @@
-.work-portfolio {
+/* === WORK PORTFOLIO === */
+.section-work-portfolio {
     padding: 170px 80px 80px;
 }
 
@@ -65,4 +66,47 @@
 .work-card .small-title {
     margin-bottom: 6px;
     white-space: nowrap;
+}
+
+/* === AGENCY STRENGTH === */
+.section-agency-strength {
+    margin: 115px;
+}
+
+.strength-header {
+    margin-bottom: 50px;
+}
+
+.strength-header .sub-title {
+    margin-bottom: 20px;
+}
+
+.strength-heading {
+    max-width: 680px;
+}
+
+.strength-grid {
+    display: flex;
+    gap: 32px;
+    width: 100%;
+}
+
+.strength-item {
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.strength-icon,
+.strength-divider {
+    margin-bottom: 35px;
+}
+
+.strength-divider {
+    width: 100%;
+    border: var(--border);
+}
+
+.strength-title {
+    margin-bottom: 15px;
 }
