@@ -5,7 +5,7 @@
 }
 
 .section-work-portfolio {
-    padding: 170px 80px 80px;
+    padding: 170px 80px 30px;
 }
 
 .work-header {
@@ -94,6 +94,7 @@
     display: flex;
     gap: 32px;
     width: 100%;
+    padding-bottom: 50px;
 }
 
 .strength-item {
@@ -197,6 +198,35 @@
 .stat-card-highlight .title,
 .stat-card-highlight .description {
     color: var(--color-bg-card-dark);
+}
+
+.work-cta {
+    padding: 20px;
+}
+
+/* === CTA WORK=== */
+.cta-box {
+    background-image: url("../images/cta-work.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 56px 80px;
+    border-radius: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 32px;
+    min-height: 410px;
+}
+
+.cta-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-bottom .description {
+    max-width: 380px;
+    margin: 0;
 }
 
 /* === BRAND PARTNERS=== */
