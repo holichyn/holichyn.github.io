@@ -198,3 +198,41 @@
 .stat-card-highlight .description {
     color: var(--color-bg-card-dark);
 }
+
+/* === BRAND PARTNERS=== */
+.work-partners {
+    margin: 115px;
+}
+
+.partners-header {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 80px;
+}
+
+.partners-header .section-title {
+    margin: 12px 0 20px;
+}
+
+.partners-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.partner-card {
+    width: calc((100% - 80px) / 5);
+    height: 130px;
+    border: var(--border);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    padding: 24px;
+}
+
+.partner-card img {
+    max-width: 100%;
+    max-height: 80px;
+    object-fit: contain;
+    display: block;
+}
