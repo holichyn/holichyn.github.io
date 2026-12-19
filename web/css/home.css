@@ -324,11 +324,11 @@
 }
 
 .agency-card-dark .agency-stat-line {
-    background-color: var(--color-bg-card-light);
+    background-color: var(--color-border-accent);
 }
 
 .agency-card-light .agency-stat-line {
-    background-color: var(--color-bg-card-dark);
+    background-color: var(--color-border);
 }
 
 .agency-stat-label {

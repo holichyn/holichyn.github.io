@@ -1,0 +1,62 @@
+/* === INSTAGRAM GALLERY === */
+.section-instagram-gallery {
+    padding: 80px 80px;
+}
+
+.instagram-gallery-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.instagram-gallery-link {
+    color: var(--color-text-title);
+    text-decoration: none;
+    border-bottom: 3px solid var(--color-link-accent-hover);
+    padding-bottom: 4px;
+    transition: var(--transition-link);
+}
+
+.instagram-gallery-link:hover {
+    color: var(--color-link-accent-hover)
+}
+
+.instagram-gallery-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.instagram-gallery-card {
+    flex: 1;
+    aspect-ratio: 1 / 1;
+    border-radius: 32px;
+    overflow: hidden;
+}
+
+.instagram-gallery-card img {
+    width: 100%;
+    height: 100%;
+}
+
+/* === BRAND TAGLINE === */
+.section-brand-tagline {
+    background-color: var(--color-bg-secondary);
+    padding: 100px 80px;
+}
+
+.tagline-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.elementra-logo,
+.statement-text {
+    flex: 1;
+}
+
+.elementra-logo img {
+    height: 44px;
+    width: auto;
+    display: block;
+}
