@@ -317,3 +317,130 @@
 .testimonial-name {
     margin-bottom: 8px;
 }
+
+@media screen and (max-width: 1278px) {
+    .project-overview-intro {
+        padding: 150px 0 70px;
+    }
+
+    .project-overview-container {
+        width: 95%;
+    }
+
+    .project-title {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .project-description {
+        width: 55%;
+    }
+
+    .project-overview-info {
+        gap: 25px;
+        padding: 35px 0 60px;
+    }
+
+    .project-lead {
+        font-size: var(--fs-lead-text-tablet);
+    }
+
+    .project-overview-details {
+        flex-wrap: wrap;
+        gap: 25px 20px;
+    }
+
+    .project-detail {
+        width: calc((100% - 20px) / 2);
+    }
+
+    /* Vision Section*/
+    .vision-container {
+        width: 95%;
+    }
+
+    .vision-title {
+        font-size: var(--fs-section-title-tablet);
+        width: 95%;
+    }
+
+    .section-title-highlight {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .vision-description {
+        width: 60%;
+        margin: 40px 0 70px auto;
+    }
+
+    /* Company stats section */
+    .company-stats {
+        padding: 30px 0;
+    }
+
+    .stats-number {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .stats-gallery {
+        width: 95%;
+        padding-top: 80px;
+    }
+
+    /* Process section */
+    .process-container {
+        width: 95%;
+    }
+
+    .process-title-header {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .process-content {
+        width: 100%;
+    }
+
+    .process-number {
+        font-size: var(--fs-faq-text-tablet);
+    }
+
+    .process-title {
+        font-size: var(--fs-faq-text-tablet);
+    }
+
+    .process-sub {
+        font-size: var(--fs-feature-title-tablet);
+    }
+
+    .process-card {
+        padding: 30px;
+    }
+
+    .title {
+        font-size: var(--fs-title-tablet);
+    }
+
+    /* Showcase section */
+    .showcase-section {
+        padding: 100px 0;
+    }
+
+    .showcase-container {
+        width: 95%;
+    }
+
+    .showcase-image {
+        height: 500px;
+    }
+
+    /* Testimonials section */
+    .testimonial-section {
+        padding: 80px 0;
+    }
+
+    .testimonial-text {
+        font-size: var(--fs-feature-title-tablet);
+    }
+
+    .testimonial-name {
+        font-size: var(--fs-small-title-tablet);
+    }

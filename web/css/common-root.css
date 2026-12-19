@@ -92,9 +92,7 @@
     /* Font Sizes */
     --fs-hero-title: 18.40vw;
     --fs-display-title: 14.80vw;
-    --fs-creative-title: 200px;
-    --fs-creative-title-tablet: 160px;
-    --fs-creative-title-mobile: 80px;
+    --fs-creative-title: 12vw;
     --fs-section-title: 57px;
     --fs-section-title-tablet: 45px;
     --fs-section-title-mobile: 36px;

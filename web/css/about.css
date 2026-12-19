@@ -272,6 +272,7 @@
 
 .team-title {
     margin-bottom: 45px;
+    white-space: nowrap;
 }
 
 .middle-title {
