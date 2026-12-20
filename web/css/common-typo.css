@@ -9,6 +9,7 @@ body {
 .hero-title,
 .display-title,
 .creative-title,
+.marquee-text,
 .section-title,
 .title,
 .faq-text,
@@ -39,6 +40,12 @@ body {
     font-size: var(--fs-creative-title);
     line-height: var(--lh-xs);
     color: var(--color-text-display-title-light);
+}
+
+.marquee-text {
+    font-size: var(--fs-marquee-text);
+    line-height: var(--lh-xs);
+    color: var(--color-text-running);
 }
 
 .section-title {
