@@ -162,6 +162,20 @@
     color: var(--color-link-accent-hover);
 }
 
+.link-faq-checkbox {
+    color: var(--color-link-faq-checkbox);
+    font-weight: var(--font-weight-medium);
+    font-size: var(--fs-input);
+    font-family: var(--font-description);
+    line-height: var(--lh-xs);
+    transition: var(--transition-button);
+    text-decoration: none;
+}
+
+.link-faq-checkbox:hover {
+    color: var(--color-link-faq-checkbox-hover);
+}
+
 /* Text Field Styles */
 .text-field {
     font-family: var(--font-description);
@@ -169,7 +183,10 @@
     font-size: var(--fs-input);
     line-height: var(--lh-lg);
     color: var(--color-text-field);
+    background-color: var(--color-background);
+    border: var(--border);
     border-color: var(--color-border);
+    border-radius: var(--border-radius-text);
     padding: 13px 14px;
     max-width: 305px;
     height: 48px;
@@ -183,6 +200,8 @@
     width: 25px;
     height: 18px;
     border-color: var(--color-border);
+    border: var(--border);
+    border-radius: var(--border-radius-small);
 }
 
 .brand {

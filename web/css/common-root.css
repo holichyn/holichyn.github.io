@@ -57,6 +57,7 @@
     --color-btn-overview-hover: #2d2f37;
 
     /* Button */
+    --border-radius-text: 10px;
     --border-radius-small: 20px;
     --border-radius-medium: 24px;
     --border-radius-large: 33px;
@@ -71,6 +72,8 @@
     --color-link-secondary-hover: #6F7281;
     --color-link-accent: #B2E4FF;
     --color-link-accent-hover: #22AFD7;
+    --color-link-faq-checkbox: #22AFD7;
+    --color-link-faq-checkbox-hover: #1892B5;
     --font-weight-normal: 400;
     --font-weight-medium: 500;
     --transition-link: 0.3s ease;
