@@ -164,3 +164,87 @@
     height: 100%;
     display: block;
 }
+
+/* === SERVICES STORY SECTION === */
+.services-story {
+    width: 100%;
+    padding: 100px 0;
+    background-color: var(--color-bg-secondary);
+}
+
+.services-story-container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.services-story-sec {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    margin-bottom: 130px;
+}
+
+.services-story-content {
+    width: 50%;
+}
+
+.story-sub {
+    margin-bottom: 20px;
+}
+
+.story-title {
+    max-width: 550px;
+    margin-bottom: 20px;
+}
+
+.story-description {
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.services-story-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--border-radius-large);
+}
+
+.story-reverse {
+    flex-direction: row-reverse;
+}
+
+.services-story-content .btn-primary {
+    display: inline-block;
+}
+
+/* === BRAND SECTION === */
+.brand-section {
+    width: 100%;
+    padding: 0 0 30px;
+}
+
+.brand-container {
+    display: flex;
+    border-bottom: var(--border);
+}
+
+.brand-logo {
+    width: calc(100% / 6);
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: var(--border);
+    padding: 30px;
+}
+
+.brand-logo:last-child {
+    border-right: none;
+}
+
+.brand-logo img {
+    width: auto;
+    height: auto;
+    display: block;
+}
