@@ -45,7 +45,7 @@
 }
 
 .services-intro-text {
-    width: 55%;
+    max-width: 750px;
 }
 
 .services-intro-sub {
@@ -180,7 +180,6 @@
 .services-story-sec {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap: 70px;
     margin-bottom: 130px;
 }
@@ -355,4 +354,222 @@
 
 .btn-primary {
     border: none;
+}
+
+@media screen and (max-width: 1278px) {
+    .services-header {
+        padding: 120px 0 80px;
+    }
+
+    .services-container {
+        width: 90%;
+    }
+
+    .services-hero,
+    .section-title-highlight {
+        max-width: 100%;
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .services-hero-description {
+        max-width: 550px;
+        margin: 20px 0 0 auto;
+    }
+
+    .services-intro {
+        padding: 0 0 100px;
+    }
+
+    .services-content {
+        gap: 40px;
+    }
+
+    .services-intro-text {
+        width: 60%;
+        max-width: none;
+    }
+
+    .services-intro-title {
+        font-size: var(--fs-section-title-tablet);
+        margin: 0 0 30px;
+    }
+
+    /* === SERVICE FEATURE SECTION === */
+    .services-feature {
+        padding: 100px 0;
+    }
+
+    .services-feature-container {
+        width: 90%;
+    }
+
+    .services-feature-title {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .services-feature-heading {
+        margin-bottom: 60px;
+    }
+
+    .services-feature-content {
+        width: 100%;
+    }
+
+    .services-feature-card {
+        min-height: 330px;
+        padding: 65px 25px;
+    }
+
+    .services-feature-icon {
+        margin: 0 auto 20px;
+    }
+
+    /* === SERVICE LIST SECTION === */
+    .services-list {
+        padding: 80px 0 100px;
+    }
+
+    .services-list-container {
+        width: 90%;
+    }
+
+    .services-list-heading {
+        margin-bottom: 40px;
+    }
+
+    .services-list-title {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .services-list-content {
+        gap: 20px 15px;
+    }
+
+    .services-list-card {
+        min-height: 285px;
+        padding: 40px;
+    }
+
+    /* === SERVICES STORY SECTION === */
+    .services-story {
+        padding: 80px 0;
+    }
+
+    .services-story-container {
+        width: 90%;
+    }
+
+    .services-story-sec {
+        gap: 50px;
+        margin-bottom: 100px;
+    }
+
+    .services-story-content {
+        width: 45%;
+    }
+
+    .services-story-image {
+        width: 50%;
+    }
+
+    .story-title {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .story-description {
+        max-width: 550px;
+        margin-bottom: 20px;
+    }
+
+    .services-story-content .btn-primary {
+        padding: 12px 36px;
+    }
+
+    /* === BRAND SECTION === */
+    .brand-container {
+        flex-wrap: wrap;
+    }
+
+    .brand-logo {
+        width: calc(100% / 3);
+        height: 130px;
+        padding: 25px;
+    }
+
+    .brand-logo.brand-last-column {
+        border-right: none;
+    }
+
+    .brand-logo.brand-first-row {
+        border-bottom: var(--border);
+    }
+
+    /* === FAQ SECTION === */
+    .services-faq {
+        padding: 90px 0;
+    }
+
+    .faq-container {
+        width: 90%;
+    }
+
+    .faq-heading {
+        margin-bottom: 45px;
+    }
+
+    .faq-heading .section-title {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .faq-item {
+        padding: 25px 45px;
+    }
+
+    .faq-item .faq-text {
+        font-size: var(--fs-faq-text-tablet);
+    }
+
+    .faq-icon {
+        font-size: 40px;
+    }
+
+    /* === CONTACT SECTION === */
+    .services-contact {
+        padding: 90px 0;
+    }
+
+    .contact-container {
+        width: 90%;
+    }
+
+    .contact-field {
+        width: 50%;
+    }
+
+    .contact-field .text-field {
+        width: 100%;
+    }
+
+    .contact-question {
+        margin-bottom: 20px;
+    }
+
+    .contact-form textarea.text-field {
+        width: 100%;
+        min-height: 120px;
+    }
+
+    .contact-checkbox {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .contact-checkbox label {
+        white-space: nowrap;
+    }
+
+    .btn-primary {
+        max-width: none;
+        padding: 12px 36px;
+    }
 }
