@@ -88,3 +88,135 @@
     width: auto;
     display: block;
 }
+
+/* Tablet Style*/
+@media screen and (max-width: 1278px) {
+    .section-title {
+        font-size: var(--fs-section-title-tablet);
+    }
+
+    .title {
+        font-size: var(--fs-title-tablet);
+    }
+
+    .feature-title {
+        font-size: var(--fs-feature-title-tablet);
+    }
+
+    .small-title {
+        font-size: var(--fs-small-title-tablet);
+    }
+
+    .section-instagram-gallery {
+        padding: 80px 32px;
+    }
+
+    .instagram-gallery-header {
+        margin-bottom: 40px;
+    }
+
+    .instagram-gallery-grid {
+        gap: 14px;
+    }
+
+    .instagram-gallery-card {
+        border-radius: 20px;
+    }
+
+    .section-office-locations {
+        padding: 60px 32px 100px;
+    }
+
+    .offices-title {
+        margin-bottom: 36px;
+    }
+
+    .office-row {
+        padding: 36px 0;
+        gap: 16px;
+    }
+
+    .section-brand-tagline {
+        padding: 80px 32px;
+    }
+
+    .elementra-logo img {
+        height: 36px;
+    }
+}
+
+/* Mobile Style*/
+@media screen and (max-width: 766px) {
+    .section-title {
+        font-size: var(--fs-section-title-mobile);
+    }
+
+    .title {
+        font-size: var(--fs-title-mobile);
+    }
+
+    .feature-title {
+        font-size: var(--fs-feature-title-mobile);
+    }
+
+    .small-title {
+        font-size: var(--fs-small-title-mobile);
+    }
+
+    .section-contact {
+        padding: 96px 20px 48px;
+    }
+
+    .section-instagram-gallery {
+        padding: 80px 20px 40px;
+    }
+
+    .instagram-gallery-header {
+        margin-bottom: 32px;
+    }
+
+    .instagram-gallery-grid {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .instagram-gallery-card {
+        flex: none;
+        width: calc((100% - 12px) / 2);
+        border-radius: 16px;
+    }
+
+    .section-office-locations {
+        padding: 48px 20px 80px;
+    }
+
+    .offices-title {
+        margin-bottom: 28px;
+    }
+
+    .office-row {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 28px 0;
+        gap: 12px;
+    }
+
+    .office-row br {
+        display: none;
+    }
+
+    .section-brand-tagline {
+        padding: 64px 20px;
+        margin-bottom: 50px;
+    }
+
+    .tagline-layout {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .elementra-logo img {
+        height: 32px;
+    }
+}
