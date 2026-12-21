@@ -37,6 +37,34 @@
     height: 100%;
 }
 
+.section-office-locations {
+    padding: 80px 80px 120px;
+}
+
+/* === OFFICE LOCATIONS === */
+.offices-title {
+    margin-bottom: 48px;
+}
+
+.offices-list {
+    border-top: var(--border);
+}
+
+.office-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+    border-bottom: var(--border);
+    gap: 24px;
+}
+
+.office-city,
+.office-address,
+.office-contact {
+    flex: 1;
+}
+
 /* === BRAND TAGLINE === */
 .section-brand-tagline {
     background-color: var(--color-bg-secondary);
