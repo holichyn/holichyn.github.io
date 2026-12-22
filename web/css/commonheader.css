@@ -72,7 +72,7 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        background-color: var(--color-bg-primary);
+        background-color: var(--color-bg-secondary);
 
         position: fixed;
         top: 0;

@@ -442,7 +442,7 @@
     }
 
     .services-list-title {
-        font-size: var(--fs-faq-text-tablet-tablet);
+        font-size: var(--fs-faq-text-tablet);
     }
 
     .services-list-content {
