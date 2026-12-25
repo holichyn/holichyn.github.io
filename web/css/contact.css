@@ -56,6 +56,11 @@
     margin-bottom: 25px;
 }
 
+.contact-form-row .nav-item {
+    min-width: 0;
+    flex: 1;
+}
+
 .nav-item {
     width: 100%;
     display: flex;
@@ -128,6 +133,7 @@
     background: transparent;
     cursor: pointer;
     position: relative;
+    flex-shrink: 0;
 }
 
 .contact-checkbox .checkbox:checked::after {
@@ -251,7 +257,15 @@
     }
 
     .section-contact {
-        padding: 130px 40px 60px;
+        padding: 130px 32px 60px;
+    }
+
+    .contact-container {
+        gap: 30px;
+    }
+
+    .contact-form-container {
+        width: 52%;
     }
 
     .section-instagram-gallery {
@@ -308,6 +322,38 @@
 
     .small-title {
         font-size: var(--fs-small-title-mobile);
+    }
+
+    .section-contact {
+        padding: 110px 20px 60px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contact-content,
+    .contact-form-container {
+        width: 100%;
+    }
+
+    .contact-form-row {
+        flex-direction: column;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+
+    .contact-form-row .text-field,
+    .contact-phone .text-field,
+    .contact-question .text-field {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .contact-phone,
+    .contact-question {
+        margin-bottom: 20px;
     }
 
     .section-instagram-gallery {
