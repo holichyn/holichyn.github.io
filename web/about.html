@@ -73,19 +73,32 @@
 
     <section class="text-roll">
         <div class="roll-content">
-            <span class="roll-item title">creativity</span>
-            <span class="roll-item title star">*</span>
-            <span class="roll-item title">storytelling</span>
-            <span class="roll-item title star">*</span>
-            <span class="roll-item title">growth</span>
-            <span class="roll-item title star">*</span>
-            <span class="roll-item title">innovation</span>
-            <span class="roll-item title star">*</span>
-            <span class="roll-item title">branding</span>
-            <span class="roll-item title star">*</span>
-            <span class="roll-item title">websites</span>
-            <span class="roll-item title star">*</span>
-            <span class="roll-item title">creativity</span>
+            <div class="roll-group">
+                <span class="roll-item title">creativity</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">storytelling</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">growth</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">innovation</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">branding</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">websites</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">creativity</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">storytelling</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">growth</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">innovation</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">branding</span>
+                <span class="roll-item title star">*</span>
+                <span class="roll-item title">websites</span>
+                <span class="roll-item title star">*</span>
+            </div>
         </div>
     </section>
 
@@ -419,9 +432,17 @@
     <script>
         gsap.fromTo(
             ".about-intro",
-            { x: 0, opacity: 0 },
+            { y: 0, opacity: 0 },
             { y: -50, opacity: 1, duration: 1 }
         );
+
+        gsap.to(".roll-content", {
+            xPercent: -50,
+            duration: 10,
+            repeat: -1,
+            ease: "none"
+        });
+
     </script>
 </body>
 

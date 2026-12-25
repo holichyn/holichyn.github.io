@@ -93,7 +93,9 @@
 
     <section class="marquee-section">
         <div class="marquee-text">
-            <p>We elevate brands through creative design work</p>
+            <div class="marquee-group">
+                <p>We elevate brands through creative design work We elevate brands through creative design work</p>
+            </div>
         </div>
     </section>
 
@@ -332,28 +334,78 @@
 
             <div class="faq-content">
                 <div class="faq-item">
-                    <h5 class="faq-text">
-                        What services does Elementra offer?
-                    </h5>
-                    <span class="faq-icon">+</span>
+                    <div class="faq-question">
+                        <h5 class="faq-text">
+                            What services does Elementra offer?
+                        </h5>
+
+                        <span class="faq-icon">+</span>
+                    </div>
+
+                    <div class="description faq-answer">
+                        <p>
+                            Elementra offers branding, web design,
+                            content creation and digital campaign services.
+                        </p>
+                    </div>
+
                 </div>
                 <div class="faq-item">
-                    <h5 class="faq-text">
-                        Do you offer consultation before starting a project?
-                    </h5>
-                    <span class="faq-icon">+</span>
+
+                    <div class="faq-question">
+                        <h5 class="faq-text">
+                            Do you offer consultation before starting a project?
+                        </h5>
+
+                        <span class="faq-icon">+</span>
+                    </div>
+
+                    <div class="description faq-answer">
+                        <p>
+                            We offer consultations to understand
+                            your goals, discuss your ideas and plan
+                            the right solutions for your project.
+                        </p>
+                    </div>
+
                 </div>
                 <div class="faq-item">
-                    <h5 class="faq-text">
-                        Can I customise a service to fit my needs?
-                    </h5>
-                    <span class="faq-icon">+</span>
+
+                    <div class="faq-question">
+                        <h5 class="faq-text">
+                            Can I customise a service to fit my needs?
+                        </h5>
+
+                        <span class="faq-icon">+</span>
+                    </div>
+
+                    <div class="description faq-answer">
+                        <p>
+                            We can customise our services based
+                            on your brand's goals, requirements and
+                            preferences.
+                        </p>
+                    </div>
+
                 </div>
                 <div class="faq-item">
-                    <h5 class="faq-text">
-                        Does Elementra specialize in specific industries?
-                    </h5>
-                    <span class="faq-icon">+</span>
+
+                    <div class="faq-question">
+                        <h5 class="faq-text">
+                            Does Elementra specialize in specific industries?
+                        </h5>
+
+                        <span class="faq-icon">+</span>
+                    </div>
+
+                    <div class="description faq-answer">
+                        <p>
+                            We work with brands across different
+                            industries and adapt our solutions
+                            to their needs.
+                        </p>
+                    </div>
+
                 </div>
 
             </div>
@@ -456,6 +508,72 @@
         </div>
     </div>
     <script src="js/menu.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+    <script src="js/common.js"></script>
+    <script>
+        gsap.fromTo(
+            ".services-header",
+            { y: 0, opacity: 0 },
+            { y: -50, opacity: 1, duration: 1 }
+        );
+
+        gsap.fromTo(
+            ".services-intro",
+            { y: 0, opacity: 0 },
+            { y: -50, opacity: 1, duration: 1 }
+        );
+
+        gsap.to(".marquee-text", {
+            xPercent: -300,
+            duration: 35,
+            repeat: -1,
+            ease: "none"
+        });
+
+        document.querySelectorAll(".faq-question").forEach((question) => {
+            question.addEventListener("click", () => {
+                const answer = question.nextElementSibling;
+                document.querySelectorAll(".faq-answer.open").forEach((openAnswer) => {
+                    if (openAnswer !== answer) {
+                        gsap.to(openAnswer, {
+                            height: 0,
+                            opacity: 0,
+                            duration: 0.4,
+                            ease: "power2.inOut"
+                        });
+
+                        openAnswer.classList.remove("open");
+                    }
+                });
+                if (answer.classList.contains("open")) {
+                    gsap.to(answer, {
+                        height: 0,
+                        opacity: 0,
+                        duration: 0.4,
+                        ease: "power2.inOut"
+                    });
+                    answer.classList.remove("open");
+                } else {
+                    gsap.set(answer, { height: "auto" });
+                    let fullHeight = answer.offsetHeight;
+                    gsap.fromTo(
+                        answer,
+                        { height: 0, opacity: 0 },
+                        {
+                            height: fullHeight,
+                            opacity: 1,
+                            duration: 0.4,
+                            ease: "power2.inOut"
+                        }
+                    );
+
+                    answer.classList.add("open");
+                }
+            });
+        });
+    </script>
 </body>
 
 </html>

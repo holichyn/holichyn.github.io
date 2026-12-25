@@ -1,5 +1,6 @@
 .services-header {
     width: 100%;
+    margin-top: 70px;
     padding: 150px 0 80px;
 }
 
@@ -272,16 +273,38 @@
 
 .faq-item {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
     padding: 30px 65px;
     border-radius: var(--border-radius-large);
     background-color: var(--color-bg-secondary);
 }
 
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.faq-text {
+    margin: 0;
+}
+
 .faq-icon {
     font-size: 50px;
     font-weight: var(--font-weight-normal);
+}
+
+.faq-answer {
+    overflow: hidden;
+    height: 0;
+    opacity: 0;
+}
+
+.faq-answer p {
+    padding-top: 15px;
 }
 
 /* === CONTACT SECTION === */

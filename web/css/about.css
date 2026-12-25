@@ -1,5 +1,6 @@
 .about-intro {
-    padding: 170px 0 80px;
+    margin-top: 70px;
+    padding: 150px 0 80px;
 }
 
 .about-container {
@@ -50,11 +51,15 @@
 }
 
 .roll-content {
+    color: var(--color-text-section-highlight-accent);
+}
+
+.roll-group {
     display: flex;
     align-items: center;
     gap: 24px;
-    padding: 0 24px;
-    color: var(--color-text-section-highlight-accent);
+    padding-right: 24px;
+    white-space: nowrap;
 }
 
 .star {
@@ -364,6 +369,10 @@
     }
 
     /* === TEXT ROLL SECTION === */
+    .text-roll {
+        padding: 20px 0;
+    }
+
     .roll-item {
         font-size: var(--fs-title-tablet)
     }
