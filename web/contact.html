@@ -43,6 +43,85 @@
         </div>
     </div>
 
+    <section class="section-contact">
+        <div class="container">
+            <p class="sub-title contact-sub-title">
+                COMMON QUESTIONS
+            </p>
+
+            <div class="contact-container">
+                <div class="contact-content">
+                    <h3 class="section-title contact-title">
+                        Have inquiries? Reach out to us!
+                    </h3>
+
+                    <p class="description contact-description">
+                        Our team at Elementra is ready to help. Get in touch and we'll respond as soon as we can.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <img src="images/location.png" alt="Location">
+                            <span class="description">245 Fifth Avenue, Suite 1201, New York, NY 10016</span>
+                        </div>
+                        <div class="contact-detail-item">
+                            <img src="images/phone.png" alt="Phone">
+                            <span class="nav-item">+1 840 841 25 69</span>
+                        </div>
+                        <div class="contact-detail-item">
+                            <img src="images/email.png" alt="Email">
+                            <span class="description">info@elementra.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="contact-form-row">
+                            <div class="nav-item">
+                                <label for="contact-name">Name<span class="required">*</span></label>
+                                <input type="text" id="contact-name" name="name" class="text-field"
+                                    placeholder="Enter your name" required>
+                                <span class="info error-msg">This field is required.</span>
+                            </div>
+
+                            <div class="nav-item">
+                                <label for="contact-email">Email<span class="required">*</span></label>
+                                <input type="email" id="contact-email" name="email" class="text-field"
+                                    placeholder="Enter your email" required>
+                                <span class="info error-msg">This field is required.</span>
+                            </div>
+                        </div>
+
+                        <div class="nav-item contact-phone">
+                            <label for="contact-phone">Phone</label>
+                            <input type="tel" id="contact-phone" name="phone" class="text-field"
+                                placeholder="Enter your number">
+                        </div>
+
+                        <div class="nav-item contact-message">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" class="text-field"
+                                placeholder="Enter your message"></textarea>
+                        </div>
+
+                        <div class="contact-checkbox-wrap">
+                            <div class="contact-checkbox">
+                                <input type="checkbox" id="agree" name="agree" class="checkbox" value="Yes" required>
+                                <label for="agree" class="info">
+                                    I agree that my submitted data is being
+                                    <a href="#" class="link-faq-checkbox">collected and stored.</a>
+                                </label>
+                            </div>
+                            <span class="info error-msg">This field is required.</span>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section class="section-instagram-gallery">
         <div class="container">
             <div class="instagram-gallery-header">
@@ -152,6 +231,25 @@
         </div>
     </div>
     <script src="js/menu.js"></script>
+    <script>
+        const form = document.getElementById('contactForm');
+        const fields = form.querySelectorAll('input, textarea');
+
+        fields.forEach(function (field) {
+            field.addEventListener('blur', function () {
+                field.classList.add('touched');
+            });
+        });
+
+        form.addEventListener('submit', function (e) {
+            fields.forEach(function (field) {
+                field.classList.add('touched');
+            });
+            if (!form.checkValidity()) {
+                e.preventDefault();
+            }
+        });
+    </script>
 </body>
 
 </html>
