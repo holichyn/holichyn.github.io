@@ -519,7 +519,6 @@
     }
 
     .team-title {
-        font-size: var(--fs-creative-title-tablet);
         margin-bottom: 35px;
     }
 
@@ -725,10 +724,6 @@
     /* === TEAM SECTION === */
     .about-creative {
         padding: 40px 0;
-    }
-
-    .team-title {
-        font-size: var(--fs-creative-title-mobile);
     }
 
     .creative-team {
