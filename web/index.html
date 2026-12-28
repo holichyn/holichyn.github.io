@@ -105,6 +105,16 @@
             <img src="images/lionel-messi.png" alt="Lionel Messi Brand Logo">
             <img src="images/tinder.png" alt="Tinder Logo">
             <img src="images/blender.png" alt="Blender Logo">
+            <img src="images/lv.png" alt="Louis Vuitton Logo">
+            <img src="images/amg.png" alt="Mercedes-AMG Logo">
+            <img src="images/visa.png" alt="Visa Logo">
+            <img src="images/ibm.png" alt="IBM Logo">
+            <img src="images/gucci.png" alt="Gucci Logo">
+            <img src="images/tesla.png" alt="Tesla Logo">
+            <img src="images/goldman-sachs.png" alt="Goldman Sachs Logo">
+            <img src="images/lionel-messi.png" alt="Lionel Messi Brand Logo">
+            <img src="images/tinder.png" alt="Tinder Logo">
+            <img src="images/blender.png" alt="Blender Logo">
         </div>
     </section>
 
@@ -399,7 +409,111 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
     <script src="js/menu.js"></script>
     <script>
+        gsap.registerPlugin(ScrollTrigger);
 
+        //Hero
+        gsap.from(".hero-heading, .hero-col-left > *, .hero-col-right > *", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power2.out",
+            stagger: 0.15
+        });
+
+        gsap.from(".hero-portrait", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power2.out",
+            delay: 0.1,
+            clearProps: "transform"
+        });
+
+        //Running Logo 
+        gsap.to(".logo-track", {
+            xPercent: -50,
+            duration: 10,
+            repeat: -1,
+            ease: "none"
+        });
+
+        //Brand Services
+        gsap.from(".services-header, .services-heading, .service-row", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".section-brand-services",
+                start: "top 80%",
+            }
+        });
+
+        //Cases Speak
+        gsap.from(".cases-heading, .case-row", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".section-cases-speak",
+                start: "top 80%",
+            }
+        });
+
+        //Creative Agency
+        gsap.from(".agency-sub-title, .agency-heading, .agency-desc-group, .agency-cards", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.15,
+            scrollTrigger: {
+                trigger: ".section-creative-agency",
+                start: "top 80%",
+            }
+        });
+
+        //CTA Banner
+        gsap.from(".cta-banner-title, .cta-banner-btn", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.15,
+            scrollTrigger: {
+                trigger: ".section-cta-banner",
+                start: "top 50%",
+            }
+        });
+
+        //Team Matter
+        gsap.from(".team-heading, .team-card", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".section-team-matter",
+                start: "top 80%",
+            }
+        });
+
+        //Instagram Feed
+        gsap.from(".instagram-card, .instagram-grid img", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.15,
+            scrollTrigger: {
+                trigger: ".section-instagram-feed",
+                start: "top 80%",
+            }
+        });
     </script>
 
 </body>
