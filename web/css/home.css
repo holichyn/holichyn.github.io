@@ -8,7 +8,6 @@
     background-image: url("../images/background-hero.jpg");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
 }
 
 .hero-heading {
@@ -20,9 +19,8 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 100px;
+    gap: 90px;
     padding: 0 80px;
-    margin: 0;
 }
 
 .hero-portrait {
@@ -39,6 +37,7 @@
 
 .hero-col-left,
 .hero-col-right {
+    flex: 1;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -59,7 +58,6 @@
 
 .hero-portrait img {
     width: 100%;
-    height: auto;
     border-radius: 32px;
     display: block;
 }
@@ -73,7 +71,6 @@
 .social-group .btn-social-media {
     text-decoration: none;
     border-color: var(--color-text-title);
-    gap: 5px;
 }
 
 .hero-showcase-tag {
@@ -86,7 +83,6 @@
 .hero-scroll-arrow {
     margin-top: 85px;
     width: 50px;
-    height: 50px;
     align-self: flex-end;
     height: auto;
     display: block;
@@ -441,6 +437,7 @@
     fill: currentColor;
     color: var(--color-text-title-dark);
     margin-bottom: 24px;
+    transition: var(--transition-link);
 }
 
 .instagram-title {
@@ -452,17 +449,16 @@
 .link-instagram {
     color: var(--color-text-title-dark);
     text-decoration: none;
+    transition: var(--transition-link);
 }
 
 .instagram-icon:hover,
 .link-instagram:hover {
     opacity: 0.7;
-    transition: var(--transition-link);
 }
 
 .instagram-handle {
     color: var(--color-text-title-dark);
-    margin: 0;
 }
 
 .instagram-caption {

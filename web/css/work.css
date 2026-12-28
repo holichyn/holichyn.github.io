@@ -33,7 +33,6 @@
 .work-row {
     display: flex;
     gap: 12px;
-    width: 100%;
 }
 
 .work-card {
@@ -303,7 +302,6 @@
     }
 
     .work-card {
-        width: calc((100% - 24px) / 3);
         transition: none;
     }
 
