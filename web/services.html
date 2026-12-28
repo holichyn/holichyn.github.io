@@ -532,6 +532,54 @@
             ease: "none"
         });
 
+        gsap.from(".services-feature-heading, .services-feature-content, .services-feature-card", {
+            y: 50,
+            opacity: 0,
+            duration: 0.5,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".services-feature",
+                start: "top 80%",
+            }
+        });
+
+        gsap.from(".services-list-heading, .services-list-content, .services-list-card", {
+            y: 50,
+            opacity: 0,
+            duration: 0.6,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".services-list",
+                start: "top 80%",
+            }
+        });
+
+        gsap.from(".services-story-sec, .story-reverse, .services-story-card", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".services-story",
+                start: "top 80%",
+            }
+        });
+
+        gsap.from(".faq-heading, .faq-content, .faq-item", {
+            y: 50,
+            opacity: 0,
+            duration: 0.5,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".services-faq",
+                start: "top 80%",
+            }
+        });
+
         document.querySelectorAll(".faq-question").forEach((question) => {
             question.addEventListener("click", () => {
                 const answer = question.nextElementSibling;
@@ -573,6 +621,12 @@
                 }
             });
         });
+
+        gsap.fromTo(
+            ".services-contact",
+            { y: 0, opacity: 0 },
+            { y: -50, opacity: 1, duration: 1 }
+        );
     </script>
 </body>
 

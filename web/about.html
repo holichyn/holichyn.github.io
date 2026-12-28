@@ -443,6 +443,53 @@
             ease: "none"
         });
 
+        gsap.from(".feature-heading, .feature-content, .feature-card", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".about-feature",
+                start: "top 80%",
+            }
+        });
+
+        gsap.from(".overview-heading, .overview-content", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.15,
+            scrollTrigger: {
+                trigger: ".about-overview",
+                start: "top 80%",
+            }
+        });
+
+        gsap.from(".mission-heading, .mission-content, .mission-item", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".about-mission",
+                start: "top 80%",
+            }
+        });
+
+        gsap.from(".creative-heading, .creative-team, .team-card, .creative-team-sub", {
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".about-creative",
+                start: "top 80%",
+            }
+        });
     </script>
 </body>
 
