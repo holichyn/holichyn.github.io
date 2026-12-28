@@ -353,6 +353,42 @@
             { y: 0, opacity: 0 },
             { y: -50, opacity: 1, duration: 1 }
         );
+
+        gsap.from(".vision-heading, .vision-image", {
+            y: 50,
+            opacity: 0,
+            duration: 0.5,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".vision-section",
+                start: "top 80%",
+            }
+        });
+
+        gsap.fromTo(
+            ".company-stats",
+            { y: 0, opacity: 0 },
+            { y: -50, opacity: 1, duration: 1 }
+        );
+
+        gsap.from(".process-heading, .process-content, .process-card, .process-image", {
+            y: 50,
+            opacity: 0,
+            duration: 0.5,
+            ease: "power2.out",
+            stagger: 0.20,
+            scrollTrigger: {
+                trigger: ".overview-process",
+                start: "top 80%",
+            }
+        });
+
+        gsap.fromTo(
+            ".testimonial-section",
+            { y: 0, opacity: 0 },
+            { y: -50, opacity: 1, duration: 1 }
+        );
     </script>
 </body>
 
