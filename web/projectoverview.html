@@ -383,6 +383,12 @@
                 start: "top 80%",
             }
         });
+
+        gsap.fromTo(
+            ".testimonial-section",
+            { y: 0, opacity: 0 },
+            { y: -50, opacity: 1, duration: 1 }
+        );
     </script>
 </body>
 
