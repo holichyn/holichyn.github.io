@@ -46,6 +46,16 @@
     object-fit: contain;
 }
 
+.contact-link {
+    color: inherit;
+    text-decoration: none;
+    transition: var(--transition-link);
+}
+
+.contact-link:hover {
+    color: var(--color-link-secondary-hover);
+}
+
 .contact-form-container {
     width: 50%;
 }
