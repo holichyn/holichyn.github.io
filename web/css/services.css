@@ -560,23 +560,13 @@
         width: 90%;
     }
 
-    .contact-form-row .text-field {
-        width: 100%;
-        max-width: none;
-    }
-
     .contact-question {
         margin-bottom: 20px;
     }
 
     .contact-form textarea.text-field {
         width: 100%;
-        min-height: 120px;
-    }
-
-    .contact-checkbox {
-        width: 100%;
-        gap: 10px;
+        min-height: 150px;
     }
 }
 
@@ -600,7 +590,7 @@
     }
 
     .services-intro {
-        padding: 0 0 80px;
+        padding: 0 0 20px;
     }
 
     .services-content {
@@ -741,7 +731,7 @@
     }
 
     .faq-item .faq-text {
-        font-size: 23px;
+        font-size: 20px;
     }
 
     .faq-icon {
