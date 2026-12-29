@@ -26,7 +26,6 @@
     color: var(--color-btn-arrow-text);
     border-radius: var(--border-radius-medium);
     max-width: 90px;
-    height: 37px;
     padding: 12px 36px;
     transition: var(--transition-button);
 }
@@ -39,7 +38,6 @@
     font-family: var(--font-description);
     font-size: var(--fs-btn-social);
     line-height: var(--lh-md);
-    height: 31px;
     padding: 6px 13px;
     border-radius: var(--border-radius-small);
 }
@@ -52,8 +50,6 @@
     background-color: var(--color-btn-primary);
     font-size: var(--fs-info);
     line-height: var(--lh-md);
-    max-width: 115px;
-    height: 43px;
     padding: 12px 17px;
     border-radius: var(--border-radius-large);
     text-decoration: none;
@@ -68,24 +64,14 @@
     background-color: var(--color-btn-primary);
     font-size: var(--fs-description);
     line-height: var(--lh-lg);
-    height: 55px;
     padding: 15px 40px;
     border-radius: var(--border-radius-large);
     text-decoration: none;
-    display: flex;
-    justify-content: center;
     white-space: nowrap;
 }
 
 .btn-faq:hover {
     background-color: var(--color-btn-faq-hover);
-}
-
-.btn-icon {
-    width: 40px;
-    height: 40px;
-    transition: var(--transition-button);
-    background-color: var(--color-btn-icon);
 }
 
 .btn-icon:hover {
@@ -189,7 +175,6 @@
     border-radius: var(--border-radius-text);
     padding: 13px 14px;
     max-width: 305px;
-    height: 48px;
 }
 
 .text-field:focus {
@@ -197,8 +182,6 @@
 }
 
 .checkbox {
-    width: 25px;
-    height: 18px;
     border-color: var(--color-border);
     border: var(--border);
     border-radius: var(--border-radius-small);
@@ -216,13 +199,6 @@
     .btn-arrow {
         padding: 10px 26px;
         max-width: 70px;
-        height: 32px;
-    }
-
-    .btn-primary {
-        max-width: 140px;
-        height: 51px;
-        padding: 16px 36px;
     }
 
     .link-contact-info {
@@ -238,20 +214,5 @@
     .link-project-email {
         font-size: var(--fs-title-tablet);
         line-height: var(--lh-xs);
-    }
-}
-
-@media screen and (max-width: 766px) {
-    .btn-primary {
-        font-size: var(--fs-input);
-        line-height: var(--lh-lg);
-        padding: 14px 32px;
-        max-width: 128px;
-        height: 47px;
-    }
-
-    .btn-arrow {
-        max-width: 70px;
-        height: 32px;
     }
 }
