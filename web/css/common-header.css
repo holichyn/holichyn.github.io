@@ -30,7 +30,6 @@
 
 .menu-item {
     display: flex;
-    align-items: center;
     gap: 30px;
     text-decoration: none;
 }
@@ -64,14 +63,15 @@
     }
 
     .menu-item {
-        display: flex;
         height: 100vh;
-        width: 40%;
+        width: 30%;
         opacity: 0;
 
         flex-direction: column;
         justify-content: center;
-        align-items: center;
+        align-items: flex-start;
+        padding-left: 50px;
+        gap: 0;
         background-color: var(--color-bg-secondary);
 
         position: fixed;
@@ -100,3 +100,4 @@
     .menu-item {
         width: 100%;
     }
+}

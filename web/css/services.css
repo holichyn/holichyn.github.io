@@ -210,10 +210,6 @@
     flex-direction: row-reverse;
 }
 
-.services-story-content .btn-primary {
-    display: inline-block;
-}
-
 /* === BRAND SECTION === */
 .brand-section {
     width: 100%;
@@ -505,11 +501,6 @@
 
     .story-description {
         max-width: 550px;
-        margin-bottom: 20px;
-    }
-
-    .services-story-content .btn-primary {
-        padding: 12px 36px;
     }
 
     /* === BRAND SECTION === */
@@ -586,11 +577,6 @@
     .contact-checkbox {
         width: 100%;
         gap: 10px;
-    }
-
-    .btn-primary {
-        max-width: none;
-        padding: 12px 36px;
     }
 }
 
