@@ -219,4 +219,8 @@
         font-size: var(--fs-title-tablet);
         line-height: var(--lh-xs);
     }
+
+    .text-field {
+        width: 100%;
+    }
 }
