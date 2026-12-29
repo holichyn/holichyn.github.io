@@ -201,6 +201,10 @@
         max-width: 70px;
     }
 
+    .btn-primary {
+        padding: 12px 30px;
+    }
+
     .link-contact-info {
         font-size: var(--fs-feature-title-tablet);
         line-height: var(--lh-sm);
